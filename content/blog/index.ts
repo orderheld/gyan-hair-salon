@@ -1,4 +1,5 @@
 import type { BlogPost } from "../types";
+import { post as ersterBesuchBarbier } from "./erster-besuch-barbier-biel";
 import { post as nackenlinie } from "./nackenlinie-herrenschnitt-biel";
 import { post as gesichtspflegeMaenner } from "./gesichtspflege-maenner-biel";
 import { post as weihnachtenSilvester } from "./haarschnitt-weihnachten-silvester-biel";
@@ -17,6 +18,7 @@ import { post as wieOftZumCoiffeur } from "./wie-oft-zum-coiffeur";
 
 // Neueste zuerst
 export const posts: BlogPost[] = [
+  ersterBesuchBarbier,
   nackenlinie,
   gesichtspflegeMaenner,
   weihnachtenSilvester,
