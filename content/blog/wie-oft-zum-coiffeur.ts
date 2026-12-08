@@ -51,7 +51,7 @@ Damit du deinen Rhythmus auch wirklich einhältst, hilft ein bisschen Planung:
 
 ## Mitten in Biel, schnell erreichbar
 
-Unser Salon liegt an der Zentralstrasse 22, wenige Gehminuten vom Bahnhof Biel. Ob du aus Mett, Madretsch, Bözingen oder aus dem Seeland kommst, etwa aus [Nidau](seo:nidau): Ein Termin lässt sich gut in den Alltag einbauen. Alle Leistungen und Preise findest du in unserer [Übersicht der Leistungen](page:services).
+Unser [Coiffeur in Biel](seo:coiffeur) liegt an der Zentralstrasse 22, wenige Gehminuten vom Bahnhof Biel. Ob du aus Mett, Madretsch, Bözingen oder aus dem Seeland kommst, etwa aus [Nidau](seo:nidau): Ein Termin lässt sich gut in den Alltag einbauen. Alle Leistungen und Preise findest du in unserer [Übersicht der Leistungen](page:services).
 
 ## Dein nächster Termin
 
@@ -86,7 +86,7 @@ Pour tenir ton rythme, un peu d'organisation aide :
 
 ## Au cœur de Bienne, facile d'accès
 
-Notre salon se trouve à la Zentralstrasse 22, à quelques minutes à pied de la gare de Bienne. Que tu viennes de Mâche, de Madretsch, de Boujean ou du Seeland, par exemple de [Nidau](seo:nidau), un rendez-vous s'intègre facilement dans ton quotidien. Tu trouveras toutes nos prestations et nos prix dans l'[aperçu des prestations](page:services).
+Notre [salon de coiffure à Bienne](seo:coiffeur) se trouve à la Zentralstrasse 22, à quelques minutes à pied de la gare de Bienne. Que tu viennes de Mâche, de Madretsch, de Boujean ou du Seeland, par exemple de [Nidau](seo:nidau), un rendez-vous s'intègre facilement dans ton quotidien. Tu trouveras toutes nos prestations et nos prix dans l'[aperçu des prestations](page:services).
 
 ## Ton prochain rendez-vous
 
@@ -121,7 +121,7 @@ A little planning makes it easy to stick to your rhythm:
 
 ## In the heart of Biel, easy to reach
 
-Our salon is at Zentralstrasse 22, a few minutes' walk from Biel station. Whether you are coming from Mett, Madretsch, Bözingen or from elsewhere in the Seeland, such as [Nidau](seo:nidau), an appointment fits easily into your day. You can find all our services and prices in our [services overview](page:services).
+Our [hairdresser in Biel](seo:coiffeur) is at Zentralstrasse 22, a few minutes' walk from Biel station. Whether you are coming from Mett, Madretsch, Bözingen or from elsewhere in the Seeland, such as [Nidau](seo:nidau), an appointment fits easily into your day. You can find all our services and prices in our [services overview](page:services).
 
 ## Your next appointment
 

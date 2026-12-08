@@ -134,4 +134,11 @@ export const googlePosts: GooglePost[] = [
     path: "/de/blog/haarschnitt-weihnachten-silvester-biel",
     action: "LEARN_MORE",
   },
+  {
+    key: "barbershop",
+    image: "/og/salon-barbershop.jpg",
+    text: "Barbershop oder Coiffeur? Bei GYAN in Biel bekommst du beides: Herren Haarschnitt mit Schere und Maschine ab CHF 40, Bart Trim mit Konturen von der Klinge für CHF 20 und die klassische Bart Rasur mit Hot Towel für CHF 28. Haar und Bart zusammen im GYAN Classic Paket für CHF 65. Zentralstrasse 22, Biel.",
+    path: "/de/barbier-biel",
+    action: "LEARN_MORE",
+  },
 ];
