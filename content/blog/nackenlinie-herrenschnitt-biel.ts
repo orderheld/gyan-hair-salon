@@ -27,7 +27,7 @@ export const post: BlogPost = {
 
 1. **Rund:** Die Ecken unten am Nacken werden weich abgerundet. Wirkt natürlich und wächst unauffällig heraus. Passt gut, wenn der Nacken eher schmal ist.
 2. **Eckig:** Eine gerade Linie mit klaren Ecken. Wirkt markant und gepflegt und lässt einen schmalen Hals breiter aussehen. Dafür sieht man schneller, wenn sie herauswächst.
-3. **Ausgefadet:** Hier gibt es keine harte Kante. Das Haar wird zum Nacken hin immer kürzer, bis es fast auf der Haut ausläuft. Ideal zu Low Fade, Mid Fade oder Skin Fade, und es wächst am natürlichsten heraus. Den Unterschied der Fade-Varianten erklärt der Artikel [Skin Fade, Low Fade oder Taper](blog:skin-fade-low-fade-taper-unterschied).
+3. **Ausgefadet:** Hier gibt es keine harte Kante. Das Haar wird zum Nacken hin immer kürzer, bis es fast auf der Haut ausläuft. Ideal zu Low Fade, Mid Fade oder Skin Fade, wie wir sie beim [Fade-Haarschnitt in Biel](seo:fade) schneiden, und es wächst am natürlichsten heraus. Den Unterschied der Fade-Varianten erklärt der Artikel [Skin Fade, Low Fade oder Taper](blog:skin-fade-low-fade-taper-unterschied).
 
 ## Welche Linie passt zu dir?
 
@@ -63,7 +63,7 @@ Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel. Geöffnet ist Montag
 
 1. **Arrondie :** les coins en bas de la nuque sont adoucis. L'effet est naturel et la repousse reste discrète. Idéal si ta nuque est plutôt étroite.
 2. **Carrée :** une ligne droite avec des coins nets. L'effet est marqué et soigné, et un cou fin paraît plus large. En revanche, on voit plus vite quand elle repousse.
-3. **En dégradé :** pas d'arête nette. Les cheveux raccourcissent progressivement vers la nuque jusqu'à disparaître presque sur la peau. Parfait avec un low fade, un mid fade ou un skin fade, et c'est la repousse la plus naturelle. Les différences entre les dégradés sont expliquées dans l'article [Skin fade, low fade ou taper](blog:skin-fade-low-fade-taper-unterschied).
+3. **En dégradé :** pas d'arête nette. Les cheveux raccourcissent progressivement vers la nuque jusqu'à disparaître presque sur la peau. Parfait avec un low fade, un mid fade ou un skin fade, comme pour un [dégradé à Bienne](seo:fade) chez GYAN, et c'est la repousse la plus naturelle. Les différences entre les dégradés sont expliquées dans l'article [Skin fade, low fade ou taper](blog:skin-fade-low-fade-taper-unterschied).
 
 ## Quelle ligne te convient ?
 
@@ -99,7 +99,7 @@ Le GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne. Ouvert du lundi 
 
 1. **Rounded:** the corners at the bottom of the neckline are softened. It looks natural and grows out discreetly. A good fit if your neck is on the narrow side.
 2. **Squared:** a straight line with clear corners. It looks sharp and groomed and makes a slim neck look wider. On the other hand, you notice sooner when it grows out.
-3. **Faded:** there is no hard edge. The hair gets shorter and shorter towards the neck until it almost disappears into the skin. Ideal with a low fade, mid fade or skin fade, and it grows out the most naturally. The difference between the fades is explained in the article [Skin fade, low fade or taper](blog:skin-fade-low-fade-taper-unterschied).
+3. **Faded:** there is no hard edge. The hair gets shorter and shorter towards the neck until it almost disappears into the skin. Ideal with a low fade, mid fade or skin fade, like the ones we cut for a [fade haircut in Biel](seo:fade), and it grows out the most naturally. The difference between the fades is explained in the article [Skin fade, low fade or taper](blog:skin-fade-low-fade-taper-unterschied).
 
 ## Which line suits you?
 
