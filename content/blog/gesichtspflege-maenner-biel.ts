@@ -56,7 +56,7 @@ Für Haar und Kopfhaut in der kalten Jahreszeit gibt es eigene Tipps im Artikel 
 
 ## Dein Face Treatment in Biel
 
-Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel. Geöffnet ist Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr und Samstag 8.30 bis 18 Uhr. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche dein Face Treatment online](page:booking) und gönn dir zwanzig Minuten nur für dich.`,
+Der GYAN Hair Salon, [Barbier und Barbershop in Biel](seo:barbier), liegt an der Zentralstrasse 22. Geöffnet ist Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr und Samstag 8.30 bis 18 Uhr. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche dein Face Treatment online](page:booking) und gönn dir zwanzig Minuten nur für dich.`,
     fr: `Cheveux et barbe sont frais, mais le visage a l'air fatigué ? Le froid, l'air chauffé et les longues journées devant l'écran se voient sur la peau. Un Face Treatment chez le barbier est le moyen le plus rapide d'y remédier. Voici comment il se déroule chez GYAN, à qui il fait du bien et ce que tu peux faire toi-même à la maison.
 
 ## Le déroulé du Face Treatment
@@ -92,7 +92,7 @@ Pour les cheveux et le cuir chevelu pendant la saison froide, lis l'article [Soi
 
 ## Ton Face Treatment à Bienne
 
-Le GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne. Ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou avec TWINT. [Réserve ton Face Treatment en ligne](page:booking) et offre-toi vingt minutes rien que pour toi.`,
+Le GYAN Hair Salon, [barbier et barbershop à Bienne](seo:barbier), se trouve à la Zentralstrasse 22. Ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou avec TWINT. [Réserve ton Face Treatment en ligne](page:booking) et offre-toi vingt minutes rien que pour toi.`,
     en: `Hair and beard freshly cut, but your face looks tired? Cold air, central heating and long days at the screen show on your skin. A face treatment at the barber is the quickest way to change that. Here is how it works at GYAN, who it is good for and what you can do yourself at home.
 
 ## How the face treatment works
@@ -128,6 +128,6 @@ For hair and scalp in the cold season, read the article [Hair care in winter](bl
 
 ## Your face treatment in Biel
 
-GYAN Hair Salon is at Zentralstrasse 22 in Biel. Opening hours are Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. Pay by cash, card or TWINT. [Book your face treatment online](page:booking) and treat yourself to twenty minutes just for you.`,
+GYAN Hair Salon, your [barber and barbershop in Biel](seo:barbier), is at Zentralstrasse 22. Opening hours are Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. Pay by cash, card or TWINT. [Book your face treatment online](page:booking) and treat yourself to twenty minutes just for you.`,
   },
 };
