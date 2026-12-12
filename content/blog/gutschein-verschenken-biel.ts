@@ -57,7 +57,7 @@ Alle aktuellen Preise findest du in unserer [Übersicht der Leistungen](page:ser
 
 ## Mitten in Biel, für die ganze Region
 
-Unser Salon liegt an der Zentralstrasse 22, wenige Gehminuten vom Bahnhof Biel. Den Gutschein kannst du also gut auf dem Weg zur Arbeit oder beim Einkaufen in der Stadt abholen. Und auch die beschenkte Person kommt leicht zu uns, ob aus der Altstadt, aus Mett oder aus dem Seeland und den Gemeinden rund um den Bielersee.
+Unser [Coiffeur in Biel](seo:coiffeur) liegt an der Zentralstrasse 22, wenige Gehminuten vom Bahnhof Biel. Den Gutschein kannst du also gut auf dem Weg zur Arbeit oder beim Einkaufen in der Stadt abholen. Und auch die beschenkte Person kommt leicht zu uns, ob aus der Altstadt, aus Mett oder aus dem Seeland und den Gemeinden rund um den Bielersee.
 
 ## Fragen zum Gutschein?
 
@@ -100,7 +100,7 @@ Tous les prix actuels se trouvent dans l'[aperçu des prestations](page:services
 
 ## Au cœur de Bienne, pour toute la région
 
-Notre salon se trouve à la Zentralstrasse 22, à quelques minutes à pied de la gare de Bienne. Tu peux donc passer chercher le bon sur le chemin du travail ou pendant tes courses en ville. Et la personne qui le reçoit vient facilement chez nous, qu'elle habite la vieille ville, Mâche, le Seeland ou un village au bord du lac de Bienne.
+Notre [salon de coiffure à Bienne](seo:coiffeur) se trouve à la Zentralstrasse 22, à quelques minutes à pied de la gare de Bienne. Tu peux donc passer chercher le bon sur le chemin du travail ou pendant tes courses en ville. Et la personne qui le reçoit vient facilement chez nous, qu'elle habite la vieille ville, Mâche, le Seeland ou un village au bord du lac de Bienne.
 
 ## Une question sur les bons cadeaux ?
 
@@ -143,7 +143,7 @@ You can find all current prices in our [services overview](page:services).
 
 ## In the heart of Biel, for the whole region
 
-Our salon is at Zentralstrasse 22, a few minutes' walk from Biel station, so picking up a voucher fits easily into your commute or a shopping trip in town. And the lucky recipient can reach us just as easily, whether they live in the old town, in Mett, out in the Seeland or in one of the villages around Lake Biel.
+Our [hairdresser in Biel](seo:coiffeur) is at Zentralstrasse 22, a few minutes' walk from Biel station, so picking up a voucher fits easily into your commute or a shopping trip in town. And the lucky recipient can reach us just as easily, whether they live in the old town, in Mett, out in the Seeland or in one of the villages around Lake Biel.
 
 ## Questions about vouchers?
 
