@@ -21,7 +21,7 @@ export const post: BlogPost = {
     en: "Modern mullet, textured crop, taper or classic side part: the men's haircut trends of 2026 and what's popular in Biel, plus The GYAN Standard look.",
   },
   body: {
-    de: `Biel ist eine Stadt, die nie ganz in eine Schublade passt: zweisprachig, kreativ, mit Uhrmacher-Tradition und Seeblick. Genau so vielfältig sind die Frisuren, die wir im Salon an der Zentralstrasse 22 jeden Tag schneiden. Trotzdem zeichnen sich 2026 ein paar klare Richtungen ab. Hier ist unser Überblick, was gerade getragen wird und für wen es passt.
+    de: `Biel ist eine Stadt, die nie ganz in eine Schublade passt: zweisprachig, kreativ, mit Uhrmacher-Tradition und Seeblick. Genau so vielfältig sind die Frisuren, die wir als [Herrencoiffeur in Biel](seo:herrencoiffeur) an der Zentralstrasse 22 jeden Tag schneiden. Trotzdem zeichnen sich 2026 ein paar klare Richtungen ab. Hier ist unser Überblick, was gerade getragen wird und für wen es passt.
 
 ## Die Trends 2026 im Überblick
 
@@ -51,7 +51,7 @@ Am Ende zählt nicht, was gerade auf Social Media läuft, sondern was an dir gut
 ## Dein nächster Look
 
 Du willst einen dieser Trends ausprobieren oder deinen Schnitt einfach auf das nächste Level bringen? [Buche deinen Termin online](page:booking) und wir finden gemeinsam die Form, die zu dir passt. Wenn du spontan bist: Zana und das Team empfangen dich während der Öffnungszeiten auch ohne Termin, wenige Gehminuten vom Bahnhof Biel.`,
-    fr: `Bienne ne rentre jamais tout à fait dans une case : bilingue, créative, horlogère et tournée vers le lac. Les coupes que nous réalisons chaque jour au salon de la Zentralstrasse 22 sont à son image. Pourtant, quelques grandes tendances se dessinent clairement en 2026. Voici notre tour d'horizon de ce qui se porte, et pour qui.
+    fr: `Bienne ne rentre jamais tout à fait dans une case : bilingue, créative, horlogère et tournée vers le lac. Les coupes que nous réalisons chaque jour comme [coiffeur homme à Bienne](seo:herrencoiffeur), à la Zentralstrasse 22, sont à son image. Pourtant, quelques grandes tendances se dessinent clairement en 2026. Voici notre tour d'horizon de ce qui se porte, et pour qui.
 
 ## Les tendances 2026 en bref
 
@@ -81,7 +81,7 @@ Au final, ce qui compte n'est pas ce qui tourne sur les réseaux, mais ce qui te
 ## Ton prochain look
 
 Envie de tester l'une de ces tendances ou simplement de faire passer ta coupe au niveau supérieur ? [Réserve ton rendez-vous en ligne](page:booking) et nous trouverons ensemble la forme qui te correspond. Si tu préfères la spontanéité, Zana et l'équipe t'accueillent sans rendez-vous pendant les heures d'ouverture, à quelques minutes à pied de la gare de Bienne.`,
-    en: `Biel never quite fits into one box: bilingual, creative, rooted in watchmaking and facing the lake. The haircuts we do every day at our salon on Zentralstrasse 22 are just as varied. Still, a few clear directions are shaping 2026. Here is our take on what men are wearing right now, and who each look suits.
+    en: `Biel never quite fits into one box: bilingual, creative, rooted in watchmaking and facing the lake. The haircuts we do every day as a [men's hairdresser in Biel](seo:herrencoiffeur) on Zentralstrasse 22 are just as varied. Still, a few clear directions are shaping 2026. Here is our take on what men are wearing right now, and who each look suits.
 
 ## The 2026 trends at a glance
 
