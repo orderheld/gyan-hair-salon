@@ -48,7 +48,7 @@ Unsicher bei den Begriffen? Ob Low Fade, Skin Fade oder Taper, erklärt der Arti
 
 ## 4. Schnitt, Konturen und Bart
 
-Danach geht es los: Schnitt mit Schere und Maschine, am Schluss saubere Konturen an Stirn, Schläfen und Nacken. Mit Bart bringen wir Länge und Linien an Wange und Hals in Form. Während des Schnitts darfst du jederzeit etwas sagen. Lieber einmal kurz in den Spiegel schauen als am Ende unzufrieden sein.
+Danach geht es los: Schnitt mit Schere und Maschine, am Schluss saubere Konturen an Stirn, Schläfen und Nacken. Mit Bart bringen wir Länge und Linien an Wange und Hals in Form, mehr dazu auf der Seite [Bartpflege in Biel](seo:bart). Während des Schnitts darfst du jederzeit etwas sagen. Lieber einmal kurz in den Spiegel schauen als am Ende unzufrieden sein.
 
 ## 5. Bezahlen und der nächste Termin
 
@@ -86,7 +86,7 @@ Pas sûr des termes ? Low fade, skin fade ou taper : tout est expliqué dans l'a
 
 ## 4. Coupe, contours et barbe
 
-Ensuite, on commence : coupe aux ciseaux et à la tondeuse, puis des contours nets sur le front, les tempes et la nuque. Si tu as une barbe, on met en forme la longueur et les lignes sur les joues et le cou. Pendant la coupe, tu peux toujours dire quelque chose. Mieux vaut jeter un coup d'œil au miroir que d'être déçu à la fin.
+Ensuite, on commence : coupe aux ciseaux et à la tondeuse, puis des contours nets sur le front, les tempes et la nuque. Si tu as une barbe, on met en forme la longueur et les lignes sur les joues et le cou, plus d'infos sur la page [taille de barbe à Bienne](seo:bart). Pendant la coupe, tu peux toujours dire quelque chose. Mieux vaut jeter un coup d'œil au miroir que d'être déçu à la fin.
 
 ## 5. Payer et prendre le prochain rendez-vous
 
@@ -124,7 +124,7 @@ Not sure about the terms? Low fade, skin fade or taper are explained in the arti
 
 ## 4. Cut, outlines and beard
 
-Then we get started: scissor and clipper cut, finished with clean outlines on the forehead, temples and neck. If you have a beard, we shape its length and the lines on your cheeks and neck. You can say something at any time during the cut. Better to take a quick look in the mirror than to be unhappy at the end.
+Then we get started: scissor and clipper cut, finished with clean outlines on the forehead, temples and neck. If you have a beard, we shape its length and the lines on your cheeks and neck, more on the page [beard grooming in Biel](seo:bart). You can say something at any time during the cut. Better to take a quick look in the mirror than to be unhappy at the end.
 
 ## 5. Paying and your next appointment
 
