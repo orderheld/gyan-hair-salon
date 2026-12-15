@@ -27,7 +27,7 @@ export const post: BlogPost = {
 
 Ein Fade ist ein Übergang, bei dem das Haar an den Seiten und am Hinterkopf von sehr kurz nach länger verläuft, ohne sichtbare Kante. Entscheidend sind zwei Fragen: Wie kurz wird es ganz unten? Und wie hoch beginnt der Übergang?
 
-**Skin Fade: bis auf die Haut.** Beim [Skin Fade](service:haarschnitt-biel) läuft das Haar unten bis auf die Haut aus. Das ist der Schnitt mit dem stärksten Kontrast: sauber, scharf, sehr modern. Er setzt präzise Arbeit voraus, denn jeder Fehler im Übergang ist sichtbar. Ein Skin Fade lässt sich mit fast jedem Deckhaar kombinieren, vom Crop bis zum Seitenscheitel.
+**Skin Fade: bis auf die Haut.** Beim [Skin Fade](seo:fade) läuft das Haar unten bis auf die Haut aus. Das ist der Schnitt mit dem stärksten Kontrast: sauber, scharf, sehr modern. Er setzt präzise Arbeit voraus, denn jeder Fehler im Übergang ist sichtbar. Ein Skin Fade lässt sich mit fast jedem Deckhaar kombinieren, vom Crop bis zum Seitenscheitel.
 
 ## Low, Mid und High Fade: die Höhe macht den Unterschied
 
@@ -63,7 +63,7 @@ Du bist unsicher, welche Höhe und welcher Kontrast zu dir passen? Genau dafür 
 
 Un fade, ou dégradé, est une transition où les cheveux sur les côtés et l'arrière de la tête passent de très courts à plus longs, sans ligne visible. Deux questions font toute la différence : jusqu'où descend la longueur tout en bas ? Et à quelle hauteur commence la transition ?
 
-**Skin fade : jusqu'à la peau.** Avec le [skin fade](service:haarschnitt-biel), les cheveux s'estompent jusqu'à la peau dans le bas. C'est la coupe au contraste le plus fort : nette, précise, très actuelle. Elle exige un travail minutieux, car la moindre erreur dans la transition se voit. Le skin fade se combine avec presque tous les dessus, du crop à la raie de côté.
+**Skin fade : jusqu'à la peau.** Avec le [skin fade](seo:fade), les cheveux s'estompent jusqu'à la peau dans le bas. C'est la coupe au contraste le plus fort : nette, précise, très actuelle. Elle exige un travail minutieux, car la moindre erreur dans la transition se voit. Le skin fade se combine avec presque tous les dessus, du crop à la raie de côté.
 
 ## Low, mid et high fade : tout est question de hauteur
 
@@ -99,7 +99,7 @@ Tu hésites sur la hauteur et le contraste qui te conviennent ? C'est justement 
 
 A fade is a transition where the hair on the sides and back of your head goes from very short to longer with no visible line. Two questions decide everything: how short does it go at the very bottom, and how high does the transition start?
 
-**Skin fade: down to the skin.** With a [skin fade](service:haarschnitt-biel), the hair blends all the way down to the skin. It is the cut with the strongest contrast: clean, sharp and very modern. It demands precise work, because every flaw in the blend shows. A skin fade pairs with almost any top, from a crop to a side part.
+**Skin fade: down to the skin.** With a [skin fade](seo:fade), the hair blends all the way down to the skin. It is the cut with the strongest contrast: clean, sharp and very modern. It demands precise work, because every flaw in the blend shows. A skin fade pairs with almost any top, from a crop to a side part.
 
 ## Low, mid and high fade: height makes the difference
 

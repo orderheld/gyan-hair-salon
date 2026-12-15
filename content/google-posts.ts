@@ -141,4 +141,11 @@ export const googlePosts: GooglePost[] = [
     path: "/de/barbier-biel",
     action: "LEARN_MORE",
   },
+  {
+    key: "erster-besuch",
+    image: "/og/zana-illustration.jpg",
+    text: "Zum ersten Mal beim Barbier? Bei GYAN beginnt jeder Schnitt mit einer kurzen Beratung: Wir schauen, wie dein Haar wächst und wie viel Zeit du morgens hast. Termin online buchen oder während der Öffnungszeiten ohne Termin vorbeikommen. Bezahlt wird bar, mit Karte oder mit TWINT. Zentralstrasse 22, Biel.",
+    path: "/de/blog/erster-besuch-barbier-biel",
+    action: "LEARN_MORE",
+  },
 ];

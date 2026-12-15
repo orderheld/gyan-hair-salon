@@ -29,7 +29,7 @@ Haar wächst im Schnitt rund einen Zentimeter pro Monat. Bei langem Haar fällt 
 
 ## Der richtige Abstand je nach Frisur
 
-- **Skin Fade und High Fade:** alle zwei bis drei Wochen. Der Übergang bis auf die Haut ist das Erste, was herauswächst. Mehr dazu im [Skin Fade](service:haarschnitt-biel).
+- **Skin Fade und High Fade:** alle zwei bis drei Wochen. Der Übergang bis auf die Haut ist das Erste, was herauswächst. Mehr dazu im [Skin Fade](seo:fade).
 - **Low oder Mid Fade mit etwas Restlänge:** alle drei bis vier Wochen.
 - **Taper, Textured Crop, klassischer Kurzhaarschnitt:** alle vier bis fünf Wochen.
 - **Seitenscheitel und mittellange Schnitte:** alle fünf bis sechs Wochen.
@@ -64,7 +64,7 @@ En moyenne, les cheveux poussent d'environ un centimètre par mois. Sur des chev
 
 ## Le bon intervalle selon ta coupe
 
-- **Skin fade et high fade :** toutes les deux à trois semaines. La transition jusqu'à la peau est la première chose qui repousse. Plus de détails sur le [skin fade](service:haarschnitt-biel).
+- **Skin fade et high fade :** toutes les deux à trois semaines. La transition jusqu'à la peau est la première chose qui repousse. Plus de détails sur le [skin fade](seo:fade).
 - **Low ou mid fade avec un peu de longueur :** toutes les trois à quatre semaines.
 - **Taper, textured crop, coupe courte classique :** toutes les quatre à cinq semaines.
 - **Raie de côté et coupes mi-longues :** toutes les cinq à six semaines.
@@ -99,7 +99,7 @@ On average, hair grows about one centimetre a month. On long hair you barely not
 
 ## The right interval for your cut
 
-- **Skin fade and high fade:** every two to three weeks. The blend down to the skin is the first thing to grow out. More on the [skin fade](service:haarschnitt-biel).
+- **Skin fade and high fade:** every two to three weeks. The blend down to the skin is the first thing to grow out. More on the [skin fade](seo:fade).
 - **Low or mid fade with some length:** every three to four weeks.
 - **Taper, textured crop, classic short cut:** every four to five weeks.
 - **Side part and medium-length cuts:** every five to six weeks.
