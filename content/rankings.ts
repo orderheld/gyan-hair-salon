@@ -29,6 +29,21 @@ export const keywords = [
 /** Neueste Prüfung zuerst */
 export const rankingChecks: RankingCheck[] = [
   {
+    date: "2026-12-16",
+    results: {
+      "coiffeur biel": { maps: 3, organic: null },
+      "biel coiffeur": { maps: 3, organic: null },
+      "herrencoiffeur biel": { maps: 3, organic: 2 },
+      "barbier biel": { maps: null, organic: 4 },
+      "barbershop biel": { maps: null, organic: 8 },
+      "coiffeur bienne": { maps: 2, organic: null },
+      "coiffeur homme bienne": { maps: null, organic: null },
+      "coiffeur ohne termin biel": { maps: null, organic: 1 },
+      "fade biel": { maps: null, organic: 1 },
+    },
+    note: "Geprüft in Ferhats Chrome. Karte «coiffeur biel»: Alep Salon 5,0 (667) und Vin Coiffeur 4,9 (401) vor GYAN 4,9 (334)",
+  },
+  {
     date: "2026-11-26",
     results: {
       "coiffeur biel": { maps: 1, organic: null },

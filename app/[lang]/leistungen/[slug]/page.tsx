@@ -43,7 +43,7 @@ export default async function ServicePage({ params }: Props) {
   const { lang, slug } = await params;
   const locale = lang as Locale;
   const d = getDict(locale);
-  const s = await getServiceBySlug(decodeURIComponent(slug));
+  const s = await getServiceBySlug(decodeURIComponent(slug), true);
   if (!s) notFound();
   // Pausierte Leistung: vorübergehend zur Übersicht statt 404 (alte Links, Google)
   if (!s.active) redirect(href(locale, "services"));

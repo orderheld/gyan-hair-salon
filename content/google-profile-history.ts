@@ -16,14 +16,14 @@ export type ProfileMonth = {
 };
 
 export const profileHistory = {
-  asOf: "2026-11-25",
+  asOf: "2026-12-16",
   months: [
     { month: "2026-06", interactions: 215, calls: 33, directions: 53, websiteClicks: 121, chatClicks: 8 },
     { month: "2026-07", interactions: 308, calls: 37, directions: 80, websiteClicks: 176, chatClicks: 15 },
     { month: "2026-08", interactions: 220, calls: 30, directions: 72, websiteClicks: 109, chatClicks: 9 },
     { month: "2026-09", interactions: 242, calls: 40, directions: 50, websiteClicks: 138, chatClicks: 14 },
     { month: "2026-10", interactions: 351, calls: 15, directions: 95, websiteClicks: 227, chatClicks: 14 },
-    { month: "2026-11", interactions: 146, calls: 9, directions: 47, websiteClicks: 90, chatClicks: 0 },
+    { month: "2026-11", interactions: 224, calls: 14, directions: 67, websiteClicks: 137, chatClicks: 6 },
   ] as ProfileMonth[],
   /** Juni bis November 2026 zusammen */
   period: "Juni–Nov. 2026",

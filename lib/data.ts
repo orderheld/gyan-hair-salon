@@ -169,9 +169,10 @@ export async function getService(id: number): Promise<Service | null> {
 }
 
 /** Leistung anhand der Adresse finden (in irgendeiner Sprache). */
-export async function getServiceBySlug(slug: string): Promise<Service | null> {
+/** includePaused: auch im Admin pausierte Leistungen finden (die Leistungsseite leitet sie zur Übersicht um) */
+export async function getServiceBySlug(slug: string, includePaused = false): Promise<Service | null> {
   const sql = await getSql();
-  const rows = await sql`SELECT * FROM services WHERE active AND (slug_de = ${slug} OR slug_fr = ${slug} OR slug_en = ${slug})`;
+  const rows = await sql`SELECT * FROM services WHERE (active OR ${includePaused}) AND (slug_de = ${slug} OR slug_fr = ${slug} OR slug_en = ${slug})`;
   return rows[0] ? mapService(rows[0]) : null;
 }
 

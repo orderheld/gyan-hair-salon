@@ -56,7 +56,7 @@ export const site = {
     "https://swissbarbers.ch/de/bern/biel-bienne/gyan-hair-salon-coiffeur-biel",
     "https://www.moneyhouse.ch/de/company/gyan-salon-inh-ali-4933313481",
   ],
-  rating: { value: "4.9", count: "330" }, // Google-Profil am 25.11.2026 (vorher 290, von Ferhat am 7.10. bestätigt)
+  rating: { value: "4.9", count: "334" }, // Google-Profil am 16.12.2026 (vorher 290, von Ferhat am 7.10. bestätigt)
 
   /** Online-Buchung: nur Zana buchbar, Hikmet folgt (bis dahin spontan) */
   team: [
