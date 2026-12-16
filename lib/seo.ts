@@ -84,7 +84,11 @@ export const absolute = (path: string) => (path.startsWith("http") ? path : `${s
 
 /** JSON-LD sicher in die Seite schreiben */
 export function jsonLd(data: unknown) {
-  return { __html: JSON.stringify(data).replace(/</g, "\\u003c") };
+  // Mehrere Objekte als @graph mit einem @context oben: manche Leser (z. B. die Google-App) erwarten @context auf oberster Ebene
+  const out = Array.isArray(data)
+    ? { "@context": "https://schema.org", "@graph": data.map((d) => (d && typeof d === "object" ? Object.fromEntries(Object.entries(d).filter(([k]) => k !== "@context")) : d)) }
+    : data;
+  return { __html: JSON.stringify(out).replace(/</g, "\\u003c") };
 }
 
 /** Meta-Beschreibung auf höchstens 160 Zeichen kürzen, am Wortende */
