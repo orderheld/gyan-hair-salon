@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { site } from "@/content/site";
 import type { Locale } from "@/content/types";
 import { relatedPosts } from "@/content/blog";
@@ -44,7 +44,9 @@ export default async function ServicePage({ params }: Props) {
   const locale = lang as Locale;
   const d = getDict(locale);
   const s = await getServiceBySlug(decodeURIComponent(slug));
-  if (!s || !s.active) notFound();
+  if (!s) notFound();
+  // Pausierte Leistung: vorübergehend zur Übersicht statt 404 (alte Links, Google)
+  if (!s.active) redirect(href(locale, "services"));
   const l = localize(s, locale);
   if (l.slug !== decodeURIComponent(slug)) permanentRedirect(servicePath(locale, s));
   const others = (await getServices()).filter((x) => x.id !== s.id).slice(0, 4).map((x) => localize(x, locale));

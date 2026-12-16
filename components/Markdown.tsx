@@ -32,7 +32,8 @@ export async function linkResolver(locale: Locale): Promise<Resolver> {
     if (kind === "page") return PAGE_KEYS[key] ? href(locale, PAGE_KEYS[key]) : null;
     if (kind === "service") {
       const s = services.find((x) => x.slug.de === key);
-      return s ? servicePath(locale, s) : href(locale, "services");
+      // Pausierte Leistungen (im Admin deaktiviert) haben keine Seite: auf die Übersicht verlinken statt auf eine 404
+      return s?.active ? servicePath(locale, s) : href(locale, "services");
     }
     if (kind === "seo") {
       const p = topics.find((x) => x.key === key) ?? places.find((x) => x.key === key);
