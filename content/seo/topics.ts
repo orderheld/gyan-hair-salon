@@ -122,9 +122,9 @@ With a 4.9 rating from more than 320 Google reviews, it's fair to say our client
       en: "Barber & barbershop Biel – fades, beards, shaves | GYAN",
     },
     description: {
-      de: "Barbier in Biel: Fades, Bartpflege und Nassrasur mit heissem Tuch an der Zentralstrasse 22. 4.9 Sterne auf Google – buch jetzt deinen Termin.",
-      fr: "Barbier à Bienne : dégradés, taille de barbe et rasage à la serviette chaude, Zentralstrasse 22. Noté 4,9 sur Google – réserve ton rendez-vous.",
-      en: "Barber in Biel: fades, beard trims and hot towel shaves at Zentralstrasse 22. Rated 4.9 on Google – book your appointment online today.",
+      de: "Barbershop und Barbier in Biel: Fades, Bartpflege und Nassrasur mit heissem Tuch an der Zentralstrasse 22. 4.9 Sterne auf Google – jetzt Termin buchen.",
+      fr: "Barbershop et barbier à Bienne : dégradés, barbe et rasage à la serviette chaude, Zentralstrasse 22. Noté 4,9 sur Google – réserve en ligne.",
+      en: "Barbershop and barber in Biel: fades, beard trims and hot towel shaves at Zentralstrasse 22. Rated 4.9 on Google – book your appointment online.",
     },
     intro: {
       de: "Bei GYAN in Biel verbinden wir das klassische Barbier-Handwerk mit modernen Schnitten. Heisse Tücher, scharfe Konturen und saubere Übergänge – in einem Salon, in dem du dir Zeit nehmen darfst.",
