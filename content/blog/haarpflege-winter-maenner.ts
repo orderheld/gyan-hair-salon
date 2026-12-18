@@ -56,7 +56,7 @@ Ein Fade bleibt auch im Winter beliebt. Wer viel draussen ist, wählt oft einen 
 
 Eine professionelle Haarwäsche beim Coiffeur tut im Winter doppelt gut. Im [GYAN Premium Paket](service:gyan-premium-paket) gehören Haarschnitt, Bart, Wäsche und Styling dazu. Beim [GYAN Full Service](service:gyan-full-service) kommt das [GYAN Face Treatment](service:gesichtspflege-biel) für die Gesichtshaut hinzu, die im Winter genauso unter Kälte und Heizung leidet.
 
-Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel und ist Montag bis Mittwoch von 9 bis 19 Uhr, Donnerstag und Freitag von 9 bis 20 Uhr und Samstag von 8.30 bis 18 Uhr geöffnet. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin online](page:booking) oder komm [ohne Termin](seo:ohne-termin) vorbei.`,
+Der GYAN Hair Salon ist dein [Herrencoiffeur in Biel](seo:herrencoiffeur) an der Zentralstrasse 22 und ist Montag bis Mittwoch von 9 bis 19 Uhr, Donnerstag und Freitag von 9 bis 20 Uhr und Samstag von 8.30 bis 18 Uhr geöffnet. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin online](page:booking) oder komm [ohne Termin](seo:ohne-termin) vorbei.`,
     fr: `Dehors le brouillard et la bise du lac de Bienne, dedans l'air sec du chauffage, et entre les deux un bonnet toute la journée : l'hiver est éprouvant pour les cheveux et le cuir chevelu. Résultat typique : un cuir chevelu qui gratte, de petites pellicules sur le pull foncé et des cheveux collés au crâne le soir. Avec quelques habitudes simples, tes cheveux restent soignés de novembre à mars.
 
 ## Pourquoi le cuir chevelu s'assèche en hiver
@@ -92,7 +92,7 @@ Le dégradé reste apprécié en hiver. Qui est souvent dehors choisit volontier
 
 Un shampooing au salon fait doublement du bien en hiver. La [formule GYAN Premium](service:gyan-premium-paket) comprend coupe, barbe, shampooing et coiffage. Le [GYAN Full Service](service:gyan-full-service) y ajoute le [GYAN Face Treatment](service:gesichtspflege-biel) pour la peau du visage, qui souffre elle aussi du froid et du chauffage.
 
-GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne et est ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou TWINT. [Réserve ton rendez-vous en ligne](page:booking) ou passe [sans rendez-vous](seo:ohne-termin).`,
+GYAN Hair Salon, ton [coiffeur homme à Bienne](seo:herrencoiffeur), se trouve à la Zentralstrasse 22 et est ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou TWINT. [Réserve ton rendez-vous en ligne](page:booking) ou passe [sans rendez-vous](seo:ohne-termin).`,
     en: `Fog and the cold bise off Lake Biel outside, dry heated air inside, and a beanie on all day in between: winter is hard work for your hair and scalp. Typical results are an itchy scalp, small flakes on your dark sweater and hair stuck flat to your head by evening. A few simple habits keep your hair in good shape from November to March.
 
 ## Why your scalp dries out in winter
@@ -128,6 +128,6 @@ Fades stay popular in winter. If you spend a lot of time outside, a low fade or 
 
 A proper wash at the barber feels twice as good in winter. The [GYAN Premium package](service:gyan-premium-paket) includes haircut, beard, wash and styling. The [GYAN Full Service](service:gyan-full-service) adds the [GYAN Face Treatment](service:gesichtspflege-biel) for your facial skin, which suffers from cold and heating just as much.
 
-GYAN Hair Salon is at Zentralstrasse 22 in Biel and is open Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. Pay by cash, card or TWINT. [Book your appointment online](page:booking) or [walk in](seo:ohne-termin).`,
+GYAN Hair Salon, your [men's hairdresser in Biel](seo:herrencoiffeur), is at Zentralstrasse 22 and is open Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. Pay by cash, card or TWINT. [Book your appointment online](page:booking) or [walk in](seo:ohne-termin).`,
   },
 };
