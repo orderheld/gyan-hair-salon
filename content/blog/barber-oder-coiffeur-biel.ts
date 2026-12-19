@@ -64,7 +64,7 @@ Die aktuellen Preise:
 - Bart Rasur (Hot Towel): CHF 28
 - GYAN Classic Paket (Haarschnitt + Bart): CHF 65, ohne Termin CHF 60
 
-Alle weiteren Angebote findest du in der [Übersicht der Leistungen](page:services). Mehr über den Salon als [Barbier in Biel](seo:barbier) und als [Herrencoiffeur in Biel](seo:herrencoiffeur) liest du auf den jeweiligen Seiten.
+Alle weiteren Angebote findest du in der [Übersicht der Leistungen](page:services). Mehr über den Salon als [Coiffeur in Biel](seo:coiffeur), als [Barbier in Biel](seo:barbier) und als [Herrencoiffeur in Biel](seo:herrencoiffeur) liest du auf den jeweiligen Seiten.
 
 ## Termin oder spontan
 
@@ -114,7 +114,7 @@ Les prix actuels :
 - Rasage à la serviette chaude : CHF 28
 - Formule GYAN Classic (coupe + barbe) : CHF 65, sans rendez-vous CHF 60
 
-Toutes les autres offres se trouvent dans l'[aperçu des prestations](page:services). Pour en savoir plus sur le salon comme [barbier à Bienne](seo:barbier) et comme [coiffeur homme à Bienne](seo:herrencoiffeur), consulte les pages correspondantes.
+Toutes les autres offres se trouvent dans l'[aperçu des prestations](page:services). Pour en savoir plus sur le salon comme [coiffeur à Bienne](seo:coiffeur), comme [barbier à Bienne](seo:barbier) et comme [coiffeur homme à Bienne](seo:herrencoiffeur), consulte les pages correspondantes.
 
 ## Avec ou sans rendez-vous
 
@@ -164,7 +164,7 @@ Current prices:
 - Hot towel shave: CHF 28
 - GYAN Classic package (haircut + beard): CHF 65, walk-in CHF 60
 
-You can find everything else in our [services overview](page:services). To read more about the salon as a [barber in Biel](seo:barbier) and as a [men's hairdresser in Biel](seo:herrencoiffeur), see those pages.
+You can find everything else in our [services overview](page:services). To read more about the salon as a [hairdresser in Biel](seo:coiffeur), as a [barber in Biel](seo:barbier) and as a [men's hairdresser in Biel](seo:herrencoiffeur), see those pages.
 
 ## Booked or walk-in
 
