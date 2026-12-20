@@ -61,7 +61,7 @@ Mehr Tipps für Bart und Haut im Herbst und Winter findest du im Artikel zur [Ba
 - [GYAN Face Treatment](service:gesichtspflege-biel): heisses Tuch, Reinigung und Pflege, ohne Rasur. CHF 25.
 - [GYAN Full Service](service:gyan-full-service): Haarschnitt, Bart, Face Treatment, Wäsche und Styling in einem Termin. CHF 90, ohne Termin CHF 85.
 
-Mehr zu Bart und Konturen liest du auf der Seite [Bartpflege in Biel](seo:bart).
+Mehr zu Bart und Konturen liest du auf der Seite [Bartpflege in Biel](seo:bart), mehr über unser Handwerk als [Barbier in Biel](seo:barbier) auf der Barbier-Seite.
 
 ## Deine Nassrasur in Biel
 
@@ -106,7 +106,7 @@ Plus de conseils pour la barbe et la peau en automne et en hiver dans l'article 
 - [GYAN Face Treatment](service:gesichtspflege-biel) : serviette chaude, nettoyage et soin, sans rasage. CHF 25.
 - [GYAN Full Service](service:gyan-full-service) : coupe, barbe, Face Treatment, shampooing et coiffage en un seul rendez-vous. CHF 90, sans rendez-vous CHF 85.
 
-Plus d'informations sur la barbe et les contours sur notre page [barbe à Bienne](seo:bart).
+Plus d'informations sur la barbe et les contours sur notre page [barbe à Bienne](seo:bart), et sur notre métier de [barbier à Bienne](seo:barbier) sur la page barbier.
 
 ## Ton rasage à Bienne
 
@@ -151,7 +151,7 @@ More tips for beard and skin in autumn and winter are in the article on [beard c
 - [GYAN Face Treatment](service:gesichtspflege-biel): hot towel, cleansing and care, without a shave. CHF 25.
 - [GYAN Full Service](service:gyan-full-service): haircut, beard, face treatment, wash and styling in one appointment. CHF 90, walk-in CHF 85.
 
-Find out more about beards and lines on our page about [beard care in Biel](seo:bart).
+Find out more about beards and lines on our page about [beard care in Biel](seo:bart), and about our craft as a [barber in Biel](seo:barbier) on the barber page.
 
 ## Your hot towel shave in Biel
 
