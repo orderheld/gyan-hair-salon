@@ -10,6 +10,7 @@ export type LighthouseRun = { date: string; commit?: string; home: number; booki
 
 /** Neueste zuerst */
 export const lighthouse: LighthouseRun[] = [
+  { date: "2026-12-21", commit: "2e80b55", home: 89, booking: 97, seo: 100, lcpHome: "2,7–3,6 s (Lab)", note: "Übliche Schwankung (Startseite 89–96); Cache-Header korrekt, echte Besucher nicht gelesen (Chrome nicht verbunden)" },
   { date: "2026-12-17", commit: "bbb0474", home: 90, booking: 94, seo: 100, lcpHome: "3,5–3,6 s (Lab), echte Besucher 0,9 s (16.12.)", note: "Im üblichen Bereich; Cache-Header korrekt, keine Änderung nötig" },
   { date: "2026-12-14", commit: "263b0de", home: 89, booking: 96, seo: 100, lcpHome: "2,7–3,6 s (Lab, Verzögerung durch Intro)", note: "Übliche Schwankung (Startseite 89–95); echte Besucher nicht gelesen, Chrome nicht verbunden" },
   { date: "2026-12-10", commit: "77bd2ea", home: 93, booking: 97, seo: 100, lcpHome: "2,9 s (Lab)", note: "Echte Besucher nicht gelesen (Chrome nicht verbunden); Footer-Link unterstrichen, Barrierefreiheit Buchung 100" },
