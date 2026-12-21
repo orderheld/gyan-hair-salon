@@ -67,7 +67,7 @@ Trägst du Bart, sollte der Übergang vom Fade an den Schläfen zum Bart fliesse
 
 ## Dein nächster Fade in Biel
 
-Der [Herren Haarschnitt](service:haarschnitt-biel) bei GYAN kostet CHF 40, ohne Termin CHF 35, und umfasst Beratung, Schnitt mit Schere und Maschine und saubere Konturen. Mehr über unsere Fades liest du auf der Seite [Fade Haarschnitt in Biel](seo:fade).
+Der [Herren Haarschnitt](service:haarschnitt-biel) bei GYAN kostet CHF 40, ohne Termin CHF 35, und umfasst Beratung, Schnitt mit Schere und Maschine und saubere Konturen. Mehr über unsere Fades liest du auf der Seite [Fade Haarschnitt in Biel](seo:fade), mehr über den Salon als [Barbershop in Biel](seo:barbier) auf der Barbier-Seite.
 
 [Buche deinen Termin online](page:booking) oder komm während der Öffnungszeiten spontan an der Zentralstrasse 22 vorbei: Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr, Samstag 8.30 bis 18 Uhr. Bezahlt wird bar, mit Karte oder mit TWINT.`,
     fr: `Un dégradé frais est parfait le premier jour. Combien de temps il le reste dépend en bonne partie de toi. Avec quelques habitudes simples, ta coupe reste nette plus longtemps, et le prochain rendez-vous devient un rafraîchissement plutôt qu'un sauvetage.
@@ -116,7 +116,7 @@ Si tu portes la barbe, la transition entre le dégradé aux tempes et la barbe d
 
 ## Ton prochain dégradé à Bienne
 
-La [coupe homme](service:haarschnitt-biel) chez GYAN coûte CHF 40, sans rendez-vous CHF 35, et comprend le conseil, la coupe aux ciseaux et à la tondeuse et des contours nets. Plus d'infos sur nos dégradés sur la page [Dégradé à Bienne](seo:fade).
+La [coupe homme](service:haarschnitt-biel) chez GYAN coûte CHF 40, sans rendez-vous CHF 35, et comprend le conseil, la coupe aux ciseaux et à la tondeuse et des contours nets. Plus d'infos sur nos dégradés sur la page [Dégradé à Bienne](seo:fade), et sur le salon comme [barbershop à Bienne](seo:barbier) sur la page barbier.
 
 [Réserve ton rendez-vous en ligne](page:booking) ou passe sans rendez-vous pendant les heures d'ouverture à la Zentralstrasse 22 : du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h, samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou avec TWINT.`,
     en: `A fresh fade looks perfect on day one. How long it stays that way is largely up to you. With a few simple habits your cut looks clean for longer, and your next appointment becomes a refresh rather than a rescue.
@@ -165,7 +165,7 @@ If you wear a beard, the transition from the fade at the temples into the beard 
 
 ## Your next fade in Biel
 
-The [men's haircut](service:haarschnitt-biel) at GYAN costs CHF 40, walk-in CHF 35, and includes a consultation, a cut with scissors and clippers, and clean lines. Read more about our fades on the [fade haircut in Biel](seo:fade) page.
+The [men's haircut](service:haarschnitt-biel) at GYAN costs CHF 40, walk-in CHF 35, and includes a consultation, a cut with scissors and clippers, and clean lines. Read more about our fades on the [fade haircut in Biel](seo:fade) page, and about the salon as a [barbershop in Biel](seo:barbier) on the barber page.
 
 [Book your appointment online](page:booking) or walk in during opening hours at Zentralstrasse 22: Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm, Saturday 8:30 am to 6 pm. Pay in cash, by card or with TWINT.`,
   },
