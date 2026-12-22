@@ -62,7 +62,7 @@ Bei GYAN beginnt jeder Schnitt mit einem kurzen Gespräch über Länge, Übergä
 - [Herren Haarschnitt](service:haarschnitt-biel): CHF 40, ohne Termin CHF 35.
 - [GYAN Signature Cut](service:gyan-signature): CHF 45.
 
-Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel, wenige Minuten vom Bahnhof. Mehr über uns liest du auf der Seite [Herrencoiffeur in Biel](seo:herrencoiffeur). Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin online](page:booking), dein Foto kannst du einfach im Salon zeigen.`,
+Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel, wenige Minuten vom Bahnhof. Mehr über uns liest du auf den Seiten [Coiffeur in Biel](seo:coiffeur) und [Herrencoiffeur in Biel](seo:herrencoiffeur). Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin online](page:booking), dein Foto kannst du einfach im Salon zeigen.`,
     fr: `« Juste un peu plus court » est la phrase la plus fréquente dans le fauteuil du coiffeur, et la moins précise. Pour l'un, c'est un centimètre, pour l'autre un dégradé tout frais. Plus tu dis clairement ce que tu veux, plus tu as de chances de quitter le salon avec la coupe que tu avais en tête. Ces sept conseils t'y aident.
 
 ## 1. Apporte une photo, idéalement deux
@@ -104,7 +104,7 @@ Chez GYAN, chaque coupe commence par une courte discussion sur la longueur, les 
 - [Coupe homme](service:haarschnitt-biel) : CHF 40, sans rendez-vous CHF 35.
 - [GYAN Signature Cut](service:gyan-signature) : CHF 45.
 
-GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne, à quelques minutes de la gare. Plus d'informations sur la page [coiffeur homme à Bienne](seo:herrencoiffeur). Paiement en espèces, par carte ou TWINT. [Réserve ton rendez-vous en ligne](page:booking), tu pourras simplement montrer ta photo au salon.`,
+GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne, à quelques minutes de la gare. Plus d'informations sur les pages [coiffeur à Bienne](seo:coiffeur) et [coiffeur homme à Bienne](seo:herrencoiffeur). Paiement en espèces, par carte ou TWINT. [Réserve ton rendez-vous en ligne](page:booking), tu pourras simplement montrer ta photo au salon.`,
     en: `"Just a bit shorter" is the most common sentence in the barber's chair, and the least precise. For one person it means a centimetre, for another a fresh fade. The more clearly you say what you want, the more likely you are to leave the salon with exactly the cut you had in mind. These seven tips help.
 
 ## 1. Bring a photo, ideally two
@@ -146,6 +146,6 @@ At GYAN every cut starts with a short chat about length, blending, lines and sty
 - [Men's haircut](service:haarschnitt-biel): CHF 40, walk-in CHF 35.
 - [GYAN Signature Cut](service:gyan-signature): CHF 45.
 
-GYAN Hair Salon is at Zentralstrasse 22 in Biel, a few minutes from the station. Find out more on the page [men's hairdresser in Biel](seo:herrencoiffeur). Pay by cash, card or TWINT. [Book your appointment online](page:booking) and simply show your photo in the salon.`,
+GYAN Hair Salon is at Zentralstrasse 22 in Biel, a few minutes from the station. Find out more on the pages [hairdresser in Biel](seo:coiffeur) and [men's hairdresser in Biel](seo:herrencoiffeur). Pay by cash, card or TWINT. [Book your appointment online](page:booking) and simply show your photo in the salon.`,
   },
 };

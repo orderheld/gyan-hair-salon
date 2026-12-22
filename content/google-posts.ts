@@ -148,4 +148,11 @@ export const googlePosts: GooglePost[] = [
     path: "/de/blog/erster-besuch-barbier-biel",
     action: "LEARN_MORE",
   },
+  {
+    key: "winter-haarpflege",
+    image: "/og/salon-lounge.jpg",
+    text: "Mütze, Heizungsluft und Nebel am Bielersee: Der Winter trocknet Haar und Kopfhaut aus. Unser Tipp: lauwarm statt heiss waschen, ein mildes Shampoo zwei- bis dreimal pro Woche und vor dem Rausgehen kurz föhnen. Mehr Tipps im GYAN Journal. Zentralstrasse 22, Biel.",
+    path: "/de/blog/haarpflege-winter-maenner",
+    action: "LEARN_MORE",
+  },
 ];
