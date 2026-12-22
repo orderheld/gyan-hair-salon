@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 type Day = { date: string; times: string[] };
-type Live = { status: string | null; isOpen: boolean; slot: string; times?: { today: Day; tomorrow: Day; service: string } | null };
+type Live = { status: string | null; isOpen: boolean; slot: string; times?: { today: Day; tomorrow: Day; next?: Day; service: string } | null };
 
 // Eine Anfrage pro Seitenaufruf, auch wenn mehrere Teile die Angaben brauchen
 let pending: Promise<Live | null> | null = null;
@@ -60,7 +60,9 @@ export function LiveSlot({ locale, fallback }: { locale: string; fallback: strin
 export function LiveTimes({ locale, bookHref, labels }: { locale: string; bookHref: string; labels: { title: string; today: string; tomorrow: string; more: string } }) {
   const live = useLive(locale);
   const t = live?.times;
-  const days = t ? ([[labels.today, t.today], [labels.tomorrow, t.tomorrow]] as const).filter(([, d]) => d.times.length) : [];
+  const intl = locale === "de" ? "de-CH" : locale === "fr" ? "fr-CH" : "en-GB";
+  const dayName = (key: string) => new Intl.DateTimeFormat(intl, { weekday: "short", day: "numeric", month: "numeric", timeZone: "UTC" }).format(new Date(`${key}T12:00:00Z`));
+  const days: [string, Day][] = t ? ([[labels.today, t.today], [labels.tomorrow, t.tomorrow], ...(t.next ? [[dayName(t.next.date), t.next] as [string, Day]] : [])] as [string, Day][]).filter(([, d]) => d.times.length) : [];
   if (!t || !days.length) return null;
   const link = (date: string, time?: string) => `${bookHref}?service=${encodeURIComponent(t.service)}&tag=${date}${time ? `&zeit=${time}` : ""}`;
   return (
@@ -85,6 +87,7 @@ export function LiveTimes({ locale, bookHref, labels }: { locale: string; bookHr
 export function LiveSoon({ locale, labels }: { locale: string; labels: { today: string; tomorrow: string; free: string } }) {
   const live = useLive(locale);
   const t = live?.times;
+  // Nur heute/morgen hervorheben; später reicht der Knopf allein
   const first = t?.today.times[0] ? [labels.today, t.today.times[0]] : t?.tomorrow.times[0] ? [labels.tomorrow, t.tomorrow.times[0]] : null;
   if (!first) return null;
   const day = labels.free.startsWith("{d}") ? first[0] : first[0].toLowerCase();
