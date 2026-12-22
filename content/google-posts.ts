@@ -155,4 +155,18 @@ export const googlePosts: GooglePost[] = [
     path: "/de/blog/haarpflege-winter-maenner",
     action: "LEARN_MORE",
   },
+  {
+    key: "gutschein-online-weihnachten",
+    image: "/og/gyan-tasche.jpg",
+    text: "Noch ein Geschenk für Weihnachten? Ein GYAN Gutschein wird garantiert genutzt. Den Betrag wählst du frei, zum Beispiel CHF 40 für einen Herren Haarschnitt oder CHF 65 für Haarschnitt und Bart im Classic Paket. Online bestellen, im Salon an der Zentralstrasse 22 in Biel abholen und bar, mit Karte oder TWINT bezahlen.",
+    path: "/de/gutschein",
+    action: "LEARN_MORE",
+  },
+  {
+    key: "freie-zeiten-neujahr",
+    image: "/og/hero-fade.jpg",
+    text: "Frisch ins neue Jahr: Bei GYAN in Biel buchst du deinen Termin bei Zana online in unter einer Minute, sofort bestätigt. Auf der Webseite siehst du direkt, welche Zeiten heute und morgen noch frei sind, ein Tipp und die Zeit ist gewählt. Herren Haarschnitt CHF 40, Haarschnitt und Bart im Classic Paket CHF 65. Oder spontan ohne Termin vorbeikommen. Zentralstrasse 22, Biel.",
+    path: "/de/termin",
+    action: "BOOK",
+  },
 ];
