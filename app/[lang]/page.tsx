@@ -6,13 +6,15 @@ import { posts } from "@/content/blog";
 import { site } from "@/content/site";
 import type { L, Locale } from "@/content/types";
 import { Filmstrip } from "@/components/motion/Filmstrip";
-import { CtaBand, SectionHead, ServiceRows, Visit, Words } from "@/components/site/Blocks";
+import { CtaBand, FreeTimes, SectionHead, ServiceRows, Visit, Words } from "@/components/site/Blocks";
 import { Intro } from "@/components/site/Intro";
 import { PostCard } from "@/components/site/PostCard";
 import { getSalonHours, getServices, localize } from "@/lib/data";
 import { fill, getDict } from "@/lib/i18n";
 import { href, type Locale as Lc } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo";
+import { getLoyaltySettings } from "@/lib/loyalty";
+import { freeNth } from "@/lib/loyalty-text";
 import { Wordmark } from "@/components/brand/Logo";
 import { LiveChip, LiveSlot } from "@/components/site/LiveInfo";
 
@@ -38,7 +40,8 @@ export default async function Home({ params }: Props) {
   const locale = (await params).lang as Lc;
   const d = getDict(locale);
   const h = d.home;
-  const [services, hours] = await Promise.all([getServices(), getSalonHours()]);
+  const [services, hours, loyalty] = await Promise.all([getServices(), getSalonHours(), getLoyaltySettings().catch(() => null)]);
+  const nth = loyalty ? freeNth(loyalty.stampsNeeded, locale) : "";
   const local = services.map((s) => localize(s, locale));
   return (
     <>
@@ -74,6 +77,7 @@ export default async function Home({ params }: Props) {
               <Link className="btn btn-dark" href={href(locale, "booking")}>{d.common.bookCta}</Link>
               <Link className="btn btn-light" href={href(locale, "services")}>{d.common.allServices}</Link>
             </div>
+            <FreeTimes locale={locale} d={d} />
             <a className="hero-rating hero-in" style={{ ["--i" as string]: 6 }} href={site.googleReviewsUrl} target="_blank" rel="noopener">
               <span className="stars" aria-hidden>★★★★★</span>
               <strong>{site.rating.value}</strong>
@@ -216,6 +220,25 @@ export default async function Home({ params }: Props) {
               <Link className="btn btn-light" href={href(locale, "contact")}>{h.wayWalkCta}</Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="section extras">
+        <div className="container extras-grid">
+          <Link className="extra" href={href(locale, "voucher")} data-reveal>
+            <span className="way-tag">{d.voucher.eyebrow}</span>
+            <strong className="extra-title">{d.voucher.title}</strong>
+            <span className="extra-text">{d.voucher.lead}</span>
+            <span className="arrow-link">{h.live.extrasVoucherCta} →</span>
+          </Link>
+          {loyalty?.loyaltyPublic && (
+            <Link className="extra" href={href(locale, "loyalty")} data-reveal style={{ transitionDelay: "120ms" }}>
+              <span className="way-tag">{d.loyalty.title}</span>
+              <strong className="extra-title">{fill(d.loyalty.cardTitle, { nth })}</strong>
+              <span className="extra-text">{fill(d.loyalty.lead, { nth })}</span>
+              <span className="arrow-link">{h.live.extrasCardCta} →</span>
+            </Link>
+          )}
         </div>
       </section>
 

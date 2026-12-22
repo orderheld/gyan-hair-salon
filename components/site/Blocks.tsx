@@ -1,4 +1,5 @@
 import { ServiceIcon } from "./ServiceIcon";
+import { LiveTimes } from "./LiveInfo";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -210,7 +211,14 @@ export function CtaBand({ locale, d, title, text }: { locale: Locale; d: Dict; t
           <Link className="btn btn-dark" href={href(locale, "booking")}>{d.common.bookCta}</Link>
           <a className="btn btn-light" href={site.phoneHref}>{site.phone}</a>
         </div>
+        <FreeTimes locale={locale} d={d} />
       </div>
     </section>
   );
+}
+
+/** Freie Zeiten heute/morgen als Direktlinks in die Buchung (lädt nach, Seite bleibt zwischengespeichert) */
+export function FreeTimes({ locale, d }: { locale: Locale; d: Dict }) {
+  const l = d.home.live;
+  return <LiveTimes locale={locale} bookHref={href(locale, "booking")} labels={{ title: l.timesTitle, today: l.today, tomorrow: l.tomorrow, more: l.more }} />;
 }

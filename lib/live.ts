@@ -42,3 +42,17 @@ export async function nextFreeSlot(durationMin: number, now = new Date()): Promi
     return null;
   }
 }
+
+/** Freie Startzeiten heute und morgen (je höchstens `max`), für die Schnellwahl auf der Webseite. */
+export async function freeTimesSoon(durationMin: number, now = new Date(), max = 6): Promise<{ today: { date: string; times: string[] }; tomorrow: { date: string; times: string[] } } | null> {
+  try {
+    const today = toDateKey(now);
+    const tomorrow = addDays(today, 1);
+    const days = await getAvailability(durationMin, { from: today, days: 2, now });
+    // Gleichmässig über den Tag verteilt statt nur die ersten Zeiten des Morgens
+    const spread = (list: string[]) => list.length <= max ? list : Array.from({ length: max }, (_, i) => list[Math.round((i * (list.length - 1)) / (max - 1))]);
+    return { today: { date: today, times: spread(days[today] ?? []) }, tomorrow: { date: tomorrow, times: spread(days[tomorrow] ?? []) } };
+  } catch {
+    return null;
+  }
+}

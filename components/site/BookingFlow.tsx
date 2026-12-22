@@ -19,6 +19,8 @@ type Props = {
   serviceGroups: Record<string, string>;
   popularLabel: string;
   initialServiceId?: number;
+  /** Gewünschter Tag/Zeit aus einem Direktlink; gilt nur, wenn noch frei */
+  wanted?: { date: string; time?: string };
   phone: string;
   phoneHref: string;
   owner: string;
@@ -56,7 +58,7 @@ const PARTS = [
   { key: "evening", test: (t: string) => t >= "17:00" },
 ] as const;
 
-export function BookingFlow({ locale, t, common, services, serviceGroups, popularLabel, initialServiceId, phone, phoneHref, owner, cancelHours, okHref, privacyHref, known, accountHref, initialAvailability, availabilityAt }: Props) {
+export function BookingFlow({ locale, t, common, services, serviceGroups, popularLabel, initialServiceId, wanted, phone, phoneHref, owner, cancelHours, okHref, privacyHref, known, accountHref, initialAvailability, availabilityAt }: Props) {
   const router = useRouter();
   const MONTHS = common.months;
   const intl = locale === "de" ? "de-CH" : locale === "fr" ? "fr-CH" : "en-GB";
@@ -75,9 +77,13 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
   const [loading, setLoading] = useState(false);
   const [date, setDate] = useState<string | null>(() => {
     const d = initial && initialAvailability?.[initial.durationMin];
+    if (d && wanted && d[wanted.date]?.length) return wanted.date;
     return d ? Object.keys(d).sort()[0] ?? null : null;
   });
-  const [time, setTime] = useState<string | null>(null);
+  const [time, setTime] = useState<string | null>(() => {
+    const d = initial && initialAvailability?.[initial.durationMin];
+    return d && wanted?.time && d[wanted.date]?.includes(wanted.time) ? wanted.time : null;
+  });
   const [part, setPart] = useState<number>(0);
   const guard = useFormGuard();
   const [form, setForm] = useState({ name: known?.name ?? "", email: known?.email ?? "", phone: known?.phone ?? "", birthDate: known?.birthDate ?? "", note: "", website: "", consent: false });
@@ -147,8 +153,9 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
       return;
     }
     if (!keepDate) {
-      setDate(Object.keys(have).sort()[0] ?? null);
-      setTime(null);
+      const w = wanted && have[wanted.date]?.length ? wanted : null;
+      setDate(w ? w.date : Object.keys(have).sort()[0] ?? null);
+      setTime(w?.time && have[w.date].includes(w.time) ? w.time : null);
     }
     if (Date.now() - loadedAt.current > STALE_MS) loadAvailability(service, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -214,6 +221,12 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
   /** Sanft zum nächsten Bedienelement scrollen, nur wenn es nicht schon sichtbar ist */
   const reveal = (selector: string) =>
     requestAnimationFrame(() => rootRef.current?.querySelector(selector)?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+
+  // Direktlink mit freier Zeit: gleich zum «Weiter»-Knopf, damit der nächste Schritt sichtbar ist
+  useEffect(() => {
+    if (time && wanted?.time === time) setTimeout(() => reveal(".picker > .step-actions"), 400);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   // Countdown für «Code erneut senden»
   useEffect(() => {

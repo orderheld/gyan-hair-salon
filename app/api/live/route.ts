@@ -4,7 +4,7 @@ import { getSalonHours, getServices } from "@/lib/data";
 import { getDict } from "@/lib/i18n";
 import { isLocale } from "@/lib/i18n/config";
 import { runEmailJobsThrottled } from "@/lib/jobs";
-import { nextFreeSlot, openState } from "@/lib/live";
+import { freeTimesSoon, nextFreeSlot, openState } from "@/lib/live";
 import { formatShortDate, formatTime } from "@/lib/time";
 
 export const dynamic = "force-dynamic";
@@ -27,12 +27,15 @@ export async function GET(request: Request) {
     : open.kind === "closed" ? live.closed.replace("{d}", locale === "fr" ? d.common.weekdays[open.weekday].toLowerCase() : d.common.weekdays[open.weekday]).replace("{t}", open.from)
     : null;
   const shortest = Math.min(...services.map((s) => s.durationMin).filter((n) => n > 0), 30);
-  const slot = await nextFreeSlot(shortest, now);
+  // Freie Zeiten heute und morgen für den Herren Haarschnitt (häufigste Buchung), als Direktlinks in die Buchung
+  const cut = services.filter((s) => s.category === "cut" && s.durationMin > 0).sort((a, b) => a.sort - b.sort)[0];
+  const [slot, soon] = await Promise.all([nextFreeSlot(shortest, now), cut ? freeTimesSoon(cut.durationMin, now) : null]);
   const slotText = !slot
     ? live.none
     : `${slot.dayOffset === 0 ? live.today : slot.dayOffset === 1 ? live.tomorrow : formatShortDate(slot.date, locale)}, ${formatTime(slot.date, locale)}`;
   // Ersatz, falls cron-job.org einmal ausfällt: Erinnerungs- und Feedback-Mails nachholen
   after(runEmailJobsThrottled);
   // Kurz im Vercel-CDN zwischenspeichern: viele Seitenaufrufe, aber nur alle 30 Sekunden eine Datenbankabfrage
-  return NextResponse.json({ status, isOpen: open.kind === "open", slot: slotText }, { headers: { "Cache-Control": "public, max-age=0, s-maxage=30, stale-while-revalidate=60" } });
+  const times = soon && cut ? { ...soon, service: cut.slug[locale] } : null;
+  return NextResponse.json({ status, isOpen: open.kind === "open", slot: slotText, times }, { headers: { "Cache-Control": "public, max-age=0, s-maxage=30, stale-while-revalidate=60" } });
 }

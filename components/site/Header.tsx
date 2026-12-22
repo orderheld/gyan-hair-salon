@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import type { L, Locale } from "@/content/types";
 import { LOCALES, ROUTES, type RouteKey } from "@/lib/i18n/config";
 import { Wordmark } from "../brand/Logo";
+import { LiveSoon } from "./LiveInfo";
 
 /** desktop: false = nur im Menü und in der Fusszeile, nicht in der Kopfzeile (zu wenig Platz) */
 type NavItem = { href: string; label: string; desktop?: boolean };
@@ -16,7 +17,7 @@ type Props = {
   accountHref: string;
   /** Stempelkarte, nur wenn sie für Kunden eingeschaltet ist */
   cardHref?: string;
-  labels: { card: string; back: string; book: string; bookShort: string; menu: string; close: string; language: string; account: string };
+  labels: { card: string; back: string; book: string; bookShort: string; menu: string; close: string; language: string; account: string; today: string; tomorrow: string; freeAt: string };
   slugIndex: L[];
   phone: string;
   phoneHref: string;
@@ -129,6 +130,7 @@ export function Header({ locale, nav, bookHref, accountHref, cardHref, labels, s
               <svg viewBox="0 0 24 24" aria-hidden fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8.5" r="3.6" /><path d="M4.8 20c.9-3.6 3.7-5.6 7.2-5.6s6.3 2 7.2 5.6" /></svg>
             </Link>
             <Link href={bookHref} className="btn btn-dark btn-sm header-book">{labels.book}</Link>
+            {!onBooking && <Link href={bookHref} className="header-book-sm">{labels.bookShort}</Link>}
             <button
               type="button"
               className={`burger ${open ? "is-open" : ""}`}
@@ -165,7 +167,10 @@ export function Header({ locale, nav, bookHref, accountHref, cardHref, labels, s
         <nav aria-label={labels.book}>
           <Link href={bookHref} className="sticky-book">
             <span className="sticky-dot" aria-hidden />
-            {labels.book}
+            <span className="sticky-txt">
+              {labels.book}
+              <LiveSoon locale={locale} labels={{ today: labels.today, tomorrow: labels.tomorrow, free: labels.freeAt }} />
+            </span>
           </Link>
         </nav>
       )}

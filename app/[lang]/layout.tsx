@@ -158,7 +158,7 @@ export default async function LangLayout({ children, params }: { children: React
           bookHref={href(locale, "booking")}
           accountHref={href(locale, "account")}
           cardHref={loyaltyOn ? href(locale, "loyalty") : undefined}
-          labels={{ card: d.loyalty.title, account: d.account.nav, back: d.common.back, book: d.common.book, bookShort: d.common.bookShort, menu: d.common.menu, close: d.common.close, language: d.common.language }}
+          labels={{ card: d.loyalty.title, account: d.account.nav, back: d.common.back, book: d.common.book, bookShort: d.common.bookShort, menu: d.common.menu, close: d.common.close, language: d.common.language, today: d.home.live.today, tomorrow: d.home.live.tomorrow, freeAt: d.common.freeAt }}
           slugIndex={slugIndex}
           phone={site.phone}
           phoneHref={site.phoneHref}

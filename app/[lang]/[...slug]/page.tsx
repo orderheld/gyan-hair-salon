@@ -9,7 +9,7 @@ import { site } from "@/content/site";
 import type { Locale, SeoPlace, SeoTopic } from "@/content/types";
 import { Markdown } from "@/components/Markdown";
 import { PostCard } from "@/components/site/PostCard";
-import { CtaBand, FaqList, faqSchema, Hours, JsonLd, PageHero, ServiceRows } from "@/components/site/Blocks";
+import { CtaBand, FaqList, faqSchema, Hours, JsonLd, PageHero, ServiceRows, FreeTimes } from "@/components/site/Blocks";
 import { getSalonHours, getServices, localize } from "@/lib/data";
 import { fill, getDict } from "@/lib/i18n";
 import { href } from "@/lib/i18n/config";
@@ -76,6 +76,7 @@ export default async function SeoPage({ params }: Props) {
           <Link className="btn btn-dark" href={href(locale, "booking")}>{d.common.bookCta}</Link>
           <a className="btn btn-light" href={site.address.mapsUrl} target="_blank" rel="noopener">{d.common.route}</a>
         </div>
+        <FreeTimes locale={locale} d={d} />
       </PageHero>
 
       <section className="section-tight">

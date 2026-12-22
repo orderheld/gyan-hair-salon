@@ -17,7 +17,7 @@ import { CUSTOMER_COOKIE, readCustomerCookie } from "@/lib/verify";
 
 // Immer frisch (Buchungsstatus, Auswahl aus der Adresse)
 export const dynamic = "force-dynamic";
-type Props = { params: Promise<{ lang: string }>; searchParams: Promise<{ service?: string }> };
+type Props = { params: Promise<{ lang: string }>; searchParams: Promise<{ service?: string; tag?: string; zeit?: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = (await params).lang as Locale;
@@ -27,7 +27,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Booking({ params, searchParams }: Props) {
   const locale = (await params).lang as Locale;
-  const { service } = await searchParams;
+  const { service, tag, zeit } = await searchParams;
+  // Direktlink aus «Freie Zeiten heute/morgen»: Tag und Zeit gleich vorwählen
+  const wanted = tag && /^\d{4}-\d{2}-\d{2}$/.test(tag) ? { date: tag, time: zeit && /^\d{2}:\d{2}$/.test(zeit) ? zeit : undefined } : undefined;
   const d = getDict(locale);
   const email = readCustomerCookie((await cookies()).get(CUSTOMER_COOKIE)?.value);
   // Alles in einem Schritt laden, die freien Zeiten gleich mit (sonst wartet der Kunde danach nochmals)
@@ -92,6 +94,7 @@ export default async function Booking({ params, searchParams }: Props) {
           serviceGroups={d.services.groups}
           popularLabel={d.services.popular}
           initialServiceId={initial}
+          wanted={wanted}
           phone={site.phone}
           phoneHref={site.phoneHref}
           owner={site.owner}

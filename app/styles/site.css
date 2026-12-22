@@ -44,6 +44,10 @@ html.menu-open .site-header::before { opacity: 1 !important; border-bottom-color
 .lang a:hover, .lang a.active { opacity: 1; }
 .lang a.active { font-weight: 600; }
 .header-book { display: none; }
+/* Kompakter Buchen-Knopf in der Kopfzeile auf dem Handy: ab dem ersten Bildschirm sichtbar */
+.header-book-sm { display: inline-flex; align-items: center; height: 36px; padding: 0 14px; margin-right: 4px; border-radius: 999px; background: var(--ink); color: var(--ivory); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+@media (min-width: 1180px) { .header-book-sm { display: none; } }
+@media (max-width: 359px) { .header-book-sm { padding: 0 11px; font-size: 13px; } }
 .header-account { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -6px; border-radius: 50%; color: inherit; opacity: 0.8; transition: opacity 0.2s, background 0.2s; }
 .header-account svg { width: 22px; height: 22px; }
 .header-card { margin-right: -10px; }
@@ -146,7 +150,9 @@ html.menu-open { overflow: hidden; }
   transition: transform 0.6s var(--ease);
   white-space: nowrap;
 }
-html[data-scrolled="2"] .sticky-book { transform: translate(-50%, 0); }
+html[data-scrolled="1"] .sticky-book, html[data-scrolled="2"] .sticky-book { transform: translate(-50%, 0); }
+.sticky-txt { display: flex; flex-direction: column; line-height: 1.2; }
+.sticky-soon { font-size: 12px; font-weight: 400; opacity: 0.75; }
 html.menu-open .sticky-book { transform: translate(-50%, 140%); }
 .sticky-dot { width: 7px; height: 7px; border-radius: 50%; background: #7fc28e; box-shadow: 0 0 0 0 rgba(127, 194, 142, 0.6); animation: pulse 2.2s infinite; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(127, 194, 142, 0); } 100% { box-shadow: 0 0 0 0 rgba(127, 194, 142, 0); } }
@@ -767,7 +773,7 @@ html.app .app-back {
 html.app .app-back svg { width: 22px; height: 22px; }
 html.app .app-back:active { background: var(--cream); }
 @media (max-width: 1199px) {
-  html.app .sticky-book { display: none; }
+  html.app .sticky-book, html.app .header-book-sm { display: none; }
   html.app .app-tabs {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
     display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: end;
@@ -1131,3 +1137,23 @@ html.app .app-back:active { background: var(--cream); }
 .vc-faq-item[open] summary::after { content: "–"; }
 .vc-faq-item p { margin: 0 0 16px; color: var(--taupe); }
 .gate-cancel { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 4px 10px; margin: 18px 0 0; text-align: center; }
+
+/* Freie Zeiten heute/morgen: Direktlinks in die Buchung */
+.live-times { margin-top: 22px; display: grid; gap: 10px; max-width: 560px; text-align: left; }
+.cta-inner .live-times { margin: 26px auto 0; padding: 16px 18px; border-radius: var(--radius-sm); background: rgba(255, 255, 255, 0.9); color: var(--ink); }
+.live-times-title { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 13px; color: var(--stone); letter-spacing: 0.02em; }
+.live-times-row { display: grid; grid-template-columns: 76px 1fr; gap: 10px; align-items: start; }
+.live-times-day { padding-top: 8px; font-size: 13px; font-weight: 600; }
+.live-times-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.live-time { display: inline-flex; align-items: center; min-height: 36px; padding: 0 13px; border: 1px solid var(--greige); border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 14px; font-variant-numeric: tabular-nums; text-decoration: none; transition: background 0.2s, border-color 0.2s; }
+.live-time:hover { border-color: var(--ink); }
+.live-time-more { border-style: dashed; color: var(--stone); }
+
+/* Gutschein und Stempelkarte auf der Startseite */
+.extras { padding-top: 0; }
+.extras-grid { display: grid; gap: 16px; }
+.extra { display: grid; gap: 10px; justify-items: start; padding: clamp(22px, 4vw, 36px); border-radius: var(--radius); background: var(--cream); color: var(--ink); text-decoration: none; transition: transform 0.4s var(--ease); }
+.extra:hover { transform: translateY(-3px); }
+.extra-title { font-family: var(--font-display); font-weight: 500; font-size: clamp(22px, 2.4vw, 28px); letter-spacing: -0.02em; line-height: 1.15; }
+.extra-text { color: var(--taupe); line-height: 1.55; }
+@media (min-width: 860px) { .extras-grid { grid-auto-flow: column; grid-auto-columns: 1fr; gap: 24px; } }

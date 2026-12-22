@@ -117,8 +117,8 @@ With a 4.9 rating from more than 320 Google reviews, it's fair to say our client
       en: "Barber and barbershop in Biel – craftsmanship for hair and beard",
     },
     title: {
-      de: "Barbier & Barbershop Biel – Fade, Bart, Rasur | GYAN",
-      fr: "Barbier & barbershop Bienne – dégradé, barbe | GYAN",
+      de: "Barber & Barbier Biel – Barbershop für Fade & Bart | GYAN",
+      fr: "Barber & barbier Bienne – barbershop, dégradé | GYAN",
       en: "Barber & barbershop Biel – fades, beards, shaves | GYAN",
     },
     description: {
