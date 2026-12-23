@@ -29,6 +29,16 @@ export const keywords = [
 /** Neueste Prüfung zuerst */
 export const rankingChecks: RankingCheck[] = [
   {
+    date: "2026-12-23",
+    results: {
+      "coiffeur biel": { maps: 3, organic: null },
+      "barbershop biel": { maps: null, organic: 6 },
+      "coiffeur bienne": { maps: 2, organic: null },
+      "coiffeur homme bienne": { maps: null, organic: null },
+    },
+    note: "Geprüft in Ferhats Chrome. Karte «coiffeur biel»: Alep Salon (673) und Vin Coiffeur (401) vor GYAN (336)",
+  },
+  {
     date: "2026-12-16",
     results: {
       "coiffeur biel": { maps: 3, organic: null },
