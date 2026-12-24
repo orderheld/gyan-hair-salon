@@ -6,9 +6,9 @@
  */
 
 export const scHistory = {
-  asOf: "2026-12-16",
+  asOf: "2026-12-24",
   /** Gesamter Zeitraum laut Google (bis zum letzten Tag in daily) */
-  totals: { clicks: 634, impressions: 9855, ctr: 0.064, position: 5.5 },
+  totals: { clicks: 724, impressions: 11702, ctr: 0.062, position: 5.7 },
   /** [Tag, Klicks, Impressionen, Ø Position]; vor dem 6.10.2026 war die Seite noch nicht bei Google */
   daily: [
   ["2026-10-06", 7, 53, 3.6],
@@ -81,6 +81,14 @@ export const scHistory = {
   ["2026-12-12", 6, 189, 5.7],
   ["2026-12-13", 4, 154, 5.7],
   ["2026-12-14", 6, 149, 5.6],
+  ["2026-12-15", 4, 211, 6.5],
+  ["2026-12-16", 4, 196, 5.9],
+  ["2026-12-17", 7, 239, 5.8],
+  ["2026-12-18", 10, 212, 6.7],
+  ["2026-12-19", 18, 213, 6.4],
+  ["2026-12-20", 14, 215, 8.7],
+  ["2026-12-21", 20, 260, 6.5],
+  ["2026-12-22", 13, 301, 6.5],
   ] as [string, number, number, number][],
   /** [Suchbegriff, Klicks, Impressionen, Ø Position], ganzer Zeitraum, nach Impressionen */
   queries: [
