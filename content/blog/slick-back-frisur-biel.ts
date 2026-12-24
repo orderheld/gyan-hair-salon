@@ -67,7 +67,7 @@ Beim Slick Back mit Fade sind die Seiten nach etwa zwei bis vier Wochen herausge
 - [Herren Haarschnitt](service:haarschnitt-biel): Beratung, Schnitt mit Schere und Maschine, saubere Konturen. CHF 40, ohne Termin CHF 35.
 - [GYAN Premium Paket](service:gyan-premium-paket): Haarschnitt, Bart, Wäsche und Styling. CHF 75, ohne Termin CHF 70.
 
-Mehr über unsere Fades liest du auf der Seite [Fade Haarschnitt in Biel](seo:fade). Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel und ist Montag bis Mittwoch von 9 bis 19 Uhr, Donnerstag und Freitag von 9 bis 20 Uhr und Samstag von 8.30 bis 18 Uhr geöffnet. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin online](page:booking).`,
+Mehr über unsere Fades liest du auf der Seite [Fade Haarschnitt in Biel](seo:fade). Der GYAN Hair Salon, dein [Barbershop in Biel](seo:barbier), liegt an der Zentralstrasse 22 und ist Montag bis Mittwoch von 9 bis 19 Uhr, Donnerstag und Freitag von 9 bis 20 Uhr und Samstag von 8.30 bis 18 Uhr geöffnet. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin online](page:booking).`,
     fr: `Coiffé en arrière, net sur les côtés, avec un peu de brillance ou tout naturel : le slick back a de l'allure sans être rigide. Il va aussi bien avec un costume qu'avec un jean et un t-shirt. Pour qu'il tienne au quotidien, il faut la bonne coupe et quelques gestes au coiffage.
 
 ## Ce qui fait un bon slick back
@@ -114,7 +114,7 @@ Avec un slick back dégradé, les côtés ont repoussé après deux à quatre se
 - [Coupe homme](service:haarschnitt-biel) : conseil, coupe aux ciseaux et à la tondeuse, contours nets. CHF 40, sans rendez-vous CHF 35.
 - [Formule GYAN Premium](service:gyan-premium-paket) : coupe, barbe, shampooing et coiffage. CHF 75, sans rendez-vous CHF 70.
 
-Plus d'informations sur nos dégradés sur la page [dégradé à Bienne](seo:fade). GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne et est ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou TWINT. [Réserve ton rendez-vous en ligne](page:booking).`,
+Plus d'informations sur nos dégradés sur la page [dégradé à Bienne](seo:fade). GYAN Hair Salon, ton [barbershop à Bienne](seo:barbier), se trouve à la Zentralstrasse 22 et est ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. Paiement en espèces, par carte ou TWINT. [Réserve ton rendez-vous en ligne](page:booking).`,
     en: `Combed back, clean on the sides, with a little shine or completely natural: the slick back looks sharp without looking stiff. It works with a suit just as well as with jeans and a T-shirt. To make it hold through the day, you need the right cut and a few simple styling steps.
 
 ## What makes a good slick back?
@@ -161,6 +161,6 @@ With a faded slick back, the sides have grown out after about two to four weeks,
 - [Men's haircut](service:haarschnitt-biel): consultation, cut with scissors and clippers, clean lines. CHF 40, walk-in CHF 35.
 - [GYAN Premium package](service:gyan-premium-paket): haircut, beard, wash and styling. CHF 75, walk-in CHF 70.
 
-Find out more about our fades on the page [fade haircut in Biel](seo:fade). GYAN Hair Salon is at Zentralstrasse 22 in Biel and is open Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. Pay by cash, card or TWINT. [Book your appointment online](page:booking).`,
+Find out more about our fades on the page [fade haircut in Biel](seo:fade). GYAN Hair Salon, your [barbershop in Biel](seo:barbier), is at Zentralstrasse 22 and is open Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. Pay by cash, card or TWINT. [Book your appointment online](page:booking).`,
   },
 };
