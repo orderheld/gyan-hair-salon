@@ -35,7 +35,7 @@ export type Citation = { id: string; name: string; url: string; status: Citation
  * «open» = noch nicht gemacht, «skip» = bewusst nicht.
  */
 export const citations: Citation[] = [
-  { id: "A1", name: "Google Unternehmensprofil", url: "https://business.google.com", status: "live", link: "citation", note: "4,9 Sterne / 334 Bewertungen (16.12.)" },
+  { id: "A1", name: "Google Unternehmensprofil", url: "https://business.google.com", status: "live", link: "citation", note: "4,9 Sterne / 336 Bewertungen (25.12.)" },
   { id: "A2", name: "Apple Business Connect", url: "https://businessconnect.apple.com", status: "open", link: "citation" },
   { id: "A3", name: "Bing Places", url: "https://www.bing.com/forbusiness", status: "open", link: "citation" },
   { id: "A4", name: "local.ch / search.ch", url: "https://customercenter.local.ch/de/update", status: "live", link: "nofollow", note: "Eintrag existiert, aber ohne Link zur Webseite (25.11.): Ferhat soll gyanhairsalon.ch im Customer Center ergänzen" },
