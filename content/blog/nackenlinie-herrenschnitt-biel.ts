@@ -56,7 +56,7 @@ Das hängt vom Schnitt ab. Eine eckige Linie oder ein Skin Fade sieht nach etwa 
 - [GYAN Signature Cut](service:gyan-signature): Haarschnitt plus individuelles Styling und Tipps, wie du es selbst stylst. CHF 45, etwa 25 Minuten.
 - [GYAN Classic Paket](service:haarschnitt-und-bart): Haarschnitt und Bart in einem Termin, Konturen an Wange und Hals inklusive. CHF 65.
 
-Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel. Geöffnet ist Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr und Samstag 8.30 bis 18 Uhr. [Buche deinen Termin online](page:booking) und lass dir die Linie ziehen, die zu dir passt.`,
+Der GYAN Hair Salon, dein [Herrencoiffeur in Biel](seo:herrencoiffeur), liegt an der Zentralstrasse 22 in Biel. Geöffnet ist Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr und Samstag 8.30 bis 18 Uhr. [Buche deinen Termin online](page:booking) und lass dir die Linie ziehen, die zu dir passt.`,
     fr: `Ta coupe, tu la vois de face chaque jour dans le miroir. La nuque, ce sont surtout les autres qui la voient : au bureau, dans la file à la gare, dans le bus derrière toi. C'est justement là qu'on voit si une coupe est fraîche ou si elle a déjà quelques semaines. Voici les différentes formes de nuque, celle qui te convient et comment la garder nette jusqu'au prochain rendez-vous.
 
 ## Les trois formes de nuque
@@ -92,7 +92,7 @@ C'est tentant de repasser la ligne avec ton propre rasoir. Le plus souvent, ça 
 - [GYAN Signature Cut](service:gyan-signature) : coupe, coiffage personnalisé et conseils pour te coiffer toi-même. CHF 45, environ 25 minutes.
 - [Formule GYAN Classic](service:haarschnitt-und-bart) : coupe et barbe en un seul rendez-vous, contours des joues et du cou compris. CHF 65.
 
-Le GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne. Ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. [Réserve ton rendez-vous en ligne](page:booking) et fais-toi tracer la ligne qui te va.`,
+Le GYAN Hair Salon, ton [coiffeur homme à Bienne](seo:herrencoiffeur), se trouve à la Zentralstrasse 22 à Bienne. Ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. [Réserve ton rendez-vous en ligne](page:booking) et fais-toi tracer la ligne qui te va.`,
     en: `You see the front of your haircut in the mirror every day. The back of your neck is mostly seen by others: at the office, in the queue at the station, on the bus behind you. That is exactly where you can tell whether a cut is fresh or already a few weeks old. Here is which necklines there are, which one suits you and how to keep it clean until your next appointment.
 
 ## The three necklines
@@ -128,6 +128,6 @@ That depends on the cut. A squared line or a skin fade stops looking fresh after
 - [GYAN Signature Cut](service:gyan-signature): haircut plus individual styling and tips on how to style it yourself. CHF 45, about 25 minutes.
 - [GYAN Classic package](service:haarschnitt-und-bart): haircut and beard in one appointment, outlines on cheeks and neck included. CHF 65.
 
-GYAN Hair Salon is at Zentralstrasse 22 in Biel. Opening hours are Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. [Book your appointment online](page:booking) and get the line that suits you.`,
+GYAN Hair Salon, your [men's hairdresser in Biel](seo:herrencoiffeur), is at Zentralstrasse 22 in Biel. Opening hours are Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm and Saturday 8.30 am to 6 pm. [Book your appointment online](page:booking) and get the line that suits you.`,
   },
 };
