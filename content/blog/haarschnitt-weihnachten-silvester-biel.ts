@@ -64,7 +64,7 @@ Noch kein Geschenk? Ein [GYAN Gutschein](page:voucher) mit frei wählbarem Betra
 - [GYAN Classic Paket](service:haarschnitt-und-bart): Haarschnitt und Bart. CHF 65, ohne Termin CHF 60.
 - [GYAN Premium Paket](service:gyan-premium-paket): Haarschnitt, Bart, Wäsche und Styling. CHF 75, ohne Termin CHF 70.
 
-Der GYAN Hair Salon liegt an der Zentralstrasse 22 in Biel, wenige Minuten vom Bahnhof. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin für die Festtage jetzt online](page:booking).`,
+Der GYAN Hair Salon, dein [Coiffeur in Biel](seo:coiffeur), liegt an der Zentralstrasse 22 in Biel, wenige Minuten vom Bahnhof. Bezahlt wird bar, mit Karte oder mit TWINT. [Buche deinen Termin für die Festtage jetzt online](page:booking).`,
     fr: `En décembre, tout se bouscule : repas d'entreprise, fête de Noël en famille, photos sous le sapin, puis le Nouvel An. Beaucoup veulent une coupe fraîche précisément pendant ces semaines, et cela se voit dans l'agenda. Avec un peu d'organisation, ta coupe est parfaite à chaque fête, sans chercher une place libre le 23 décembre.
 
 ## Le bon moment pour la coupe
@@ -108,7 +108,7 @@ Pas encore de cadeau ? Un [bon cadeau GYAN](page:voucher) au montant libre arriv
 - [Formule GYAN Classic](service:haarschnitt-und-bart) : coupe et barbe. CHF 65, sans rendez-vous CHF 60.
 - [Formule GYAN Premium](service:gyan-premium-paket) : coupe, barbe, shampooing et coiffage. CHF 75, sans rendez-vous CHF 70.
 
-GYAN Hair Salon se trouve à la Zentralstrasse 22 à Bienne, à quelques minutes de la gare. Paiement en espèces, par carte ou TWINT. [Réserve dès maintenant ton rendez-vous pour les fêtes](page:booking).`,
+GYAN Hair Salon, ton [coiffeur à Bienne](seo:coiffeur), se trouve à la Zentralstrasse 22 à Bienne, à quelques minutes de la gare. Paiement en espèces, par carte ou TWINT. [Réserve dès maintenant ton rendez-vous pour les fêtes](page:booking).`,
     en: `December gets crowded: office dinners, Christmas with the family, photos under the tree and then New Year's Eve. Lots of people want a fresh cut in exactly these weeks, and the calendar shows it. With a little planning your cut looks right at every party, without hunting for a free slot on 23 December.
 
 ## The right time for your cut
@@ -152,6 +152,6 @@ Still need a present? A [GYAN gift card](page:voucher) for any amount comes in a
 - [GYAN Classic package](service:haarschnitt-und-bart): haircut and beard. CHF 65, walk-in CHF 60.
 - [GYAN Premium package](service:gyan-premium-paket): haircut, beard, wash and styling. CHF 75, walk-in CHF 70.
 
-GYAN Hair Salon is at Zentralstrasse 22 in Biel, a few minutes from the station. Pay by cash, card or TWINT. [Book your holiday appointment online now](page:booking).`,
+GYAN Hair Salon, your [hairdresser in Biel](seo:coiffeur), is at Zentralstrasse 22 in Biel, a few minutes from the station. Pay by cash, card or TWINT. [Book your holiday appointment online now](page:booking).`,
   },
 };
