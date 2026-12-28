@@ -6,7 +6,7 @@ import { posts } from "@/content/blog";
 import { site } from "@/content/site";
 import type { Locale } from "@/content/types";
 import { Markdown, readingTime } from "@/components/Markdown";
-import { Breadcrumbs, CtaBand, JsonLd } from "@/components/site/Blocks";
+import { Breadcrumbs, CtaBand, FreeTimes, JsonLd } from "@/components/site/Blocks";
 import { formatPostDate, PostCard } from "@/components/site/PostCard";
 import { getDict } from "@/lib/i18n";
 import { HREFLANG, href } from "@/lib/i18n/config";
@@ -67,6 +67,7 @@ export default async function PostPage({ params }: Props) {
             <p className="aside-title">{d.home.finalTitle}</p>
             <p className="muted">{d.home.finalText}</p>
             <Link className="btn btn-dark" href={href(locale, "booking")}>{d.common.bookCta}</Link>
+            <FreeTimes locale={locale} d={d} />
           </div>
           </div>
         </div>
