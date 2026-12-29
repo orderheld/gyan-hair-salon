@@ -169,4 +169,18 @@ export const googlePosts: GooglePost[] = [
     path: "/de/termin",
     action: "BOOK",
   },
+  {
+    key: "rasur-neujahr",
+    image: "/og/cut-bart.jpg",
+    text: "Frisch rasiert ins neue Jahr: Die Bart Rasur mit Hot Towel bei GYAN in Biel ist eine Nassrasur mit heissem Tuch, Schaum und Pflege, für CHF 28 in rund 20 Minuten. Lieber nur saubere Konturen? Der Bart Trim kostet CHF 20. Haar und Bart zusammen gibt es im GYAN Classic Paket für CHF 65. Termin online buchen, sofort bestätigt. Zentralstrasse 22, Biel.",
+    path: "/de/termin",
+    action: "BOOK",
+  },
+  {
+    key: "ohne-termin-januar",
+    image: "/og/salon-spiegel.jpg",
+    text: "Neues Jahr, spontan frisch geschnitten: Bei GYAN in Biel kommst du während der Öffnungszeiten auch ohne Termin vorbei. Ohne Termin kostet der Herren Haarschnitt CHF 35 statt CHF 40, das Classic Paket mit Haarschnitt und Bart CHF 60. Einfach in der Lounge Platz nehmen, sobald ein Stuhl frei ist, bist du dran. Lieber fix planen? Online buchen dauert unter einer Minute. Zentralstrasse 22, Biel.",
+    path: "/de/coiffeur-ohne-termin-biel",
+    action: "LEARN_MORE",
+  },
 ];
