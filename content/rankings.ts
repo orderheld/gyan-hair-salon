@@ -29,6 +29,16 @@ export const keywords = [
 /** Neueste Prüfung zuerst */
 export const rankingChecks: RankingCheck[] = [
   {
+    date: "2026-12-29",
+    results: {
+      "coiffeur biel": { maps: 3, organic: null },
+      "herrencoiffeur biel": { maps: 3, organic: 7 },
+      "barbier biel": { maps: null, organic: 6 },
+      "coiffeur homme bienne": { maps: null, organic: null },
+    },
+    note: "Geprüft in Ferhats Chrome. Karte «coiffeur biel»: Alep Salon und Vin Coiffeur vor GYAN. «barber biel»: nicht auf Seite 1, Karte meli selmani, Maz barber, Star Barbershop",
+  },
+  {
     date: "2026-12-23",
     results: {
       "coiffeur biel": { maps: 3, organic: null },
