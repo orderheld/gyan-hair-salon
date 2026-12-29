@@ -509,6 +509,8 @@ const de = {
     email: "E-Mail",
     phone: "Telefon",
     birthDate: "Geburtsdatum",
+    birthPlaceholder: "TT.MM.JJJJ",
+    emailTypo: "Meintest du {email}?",
     note: "Wunsch oder Hinweis (optional)",
     privacyNote: "Mit der Buchung erhältst du eine Bestätigung per E-Mail.",
     submit: "Verbindlich buchen",

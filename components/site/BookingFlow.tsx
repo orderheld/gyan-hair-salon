@@ -8,6 +8,8 @@ import { formatChf, formatDuration } from "@/lib/format";
 import type { Dict } from "@/lib/i18n/dict/de";
 import { fill } from "@/lib/i18n/fill";
 import { askPushPermission } from "@/lib/push-client";
+import { BirthDateInput } from "./BirthDateInput";
+import { trackStep } from "./VisitBeacon";
 
 type Service = { id: number; name: string; short: string; durationMin: number; priceChf: number; priceFrom: boolean; category: string; popular: boolean };
 type Props = {
@@ -39,6 +41,42 @@ type Days = Record<string, string[]>;
 type ByDuration = Record<number, Days>;
 /** Danach werden die freien Zeiten im Hintergrund aufgefrischt */
 const STALE_MS = 90_000;
+/** Angefangene Buchung im Tab merken: wer zum Mail-Programm wechselt (Code), verliert sonst alles, wenn das Handy die Seite neu lädt */
+const SAVE_KEY = "gyan_booking";
+const SAVE_MS = 45 * 60_000;
+type Saved = { at: number; serviceId: number; date: string | null; time: string | null; step: 1 | 2 | 3; stage: "form" | "code"; form: { name: string; email: string; phone: string; birthDate: string; note: string; consent: boolean } };
+
+/** Häufige Tippfehler in E-Mail-Adressen (gmial.com, hotmail.con …): sonst kommt der Code nie an */
+const MAIL_DOMAINS = ["gmail.com", "hotmail.com", "hotmail.ch", "outlook.com", "outlook.de", "icloud.com", "me.com", "yahoo.com", "yahoo.de", "bluewin.ch", "gmx.ch", "gmx.net", "gmx.de", "sunrise.ch", "hispeed.ch", "live.com", "web.de", "protonmail.com", "proton.me",
+  "hotmail.fr", "hotmail.de", "hotmail.it", "outlook.ch", "outlook.fr", "yahoo.fr", "yahoo.ch", "live.fr", "live.de", "live.ch", "orange.fr", "free.fr", "gmx.at", "gmx.fr", "bluemail.ch", "vtxmail.ch", "msn.com", "aol.com", "t-online.de", "googlemail.com"];
+function distance(a: string, b: string) {
+  const row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = row[0];
+    row[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cur = row[j];
+      row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+  }
+  return row[b.length];
+}
+export function mailSuggestion(email: string): string | null {
+  const m = email.trim().toLowerCase().match(/^([^@\s]+)@([^@\s]+)$/);
+  if (!m) return null;
+  const [, user, domain] = m;
+  if (MAIL_DOMAINS.includes(domain)) return null;
+  let best: string | null = null;
+  let bestD = 3;
+  for (const d of MAIL_DOMAINS) {
+    const dist = distance(domain, d);
+    if (dist < bestD) [best, bestD] = [d, dist];
+  }
+  // Nur echte Tippfehler: höchstens 2 Zeichen daneben, bei kurzen Domains 1
+  if (!best || bestD > (domain.length < 8 ? 1 : 2)) return null;
+  return `${user}@${best}`;
+}
 
 const pad = (n: number) => String(n).padStart(2, "0");
 const parseKey = (key: string) => key.split("-").map(Number) as [number, number, number];
@@ -95,6 +133,49 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
   const [code, setCode] = useState("");
   const [resendAt, setResendAt] = useState(0);
   const [now, setNow] = useState(() => Date.now());
+  const restored = useRef(false);
+  const firstService = useRef(true);
+
+  // Angefangene Buchung wiederherstellen (z. B. nach dem Wechsel zum Mail-Programm für den Code)
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(SAVE_KEY) ?? "null") as Saved | null;
+      const s = saved && Date.now() - saved.at < SAVE_MS ? services.find((x) => x.id === saved.serviceId) : null;
+      // Ein neuer Direktlink (andere Leistung oder Zeit) geht vor
+      if (saved && s && !(initialServiceId && initialServiceId !== s.id) && !wanted) {
+        const free = byDuration?.[s.durationMin];
+        const stillFree = !!(saved.date && saved.time && free?.[saved.date]?.includes(saved.time));
+        firstService.current = true; // gewählten Tag behalten
+        setService(s);
+        setDate(saved.date && free?.[saved.date]?.length ? saved.date : free ? Object.keys(free).sort()[0] ?? null : saved.date);
+        setTime(stillFree ? saved.time : null);
+        setStep(stillFree ? saved.step : Math.min(saved.step, 2) as 1 | 2);
+        setStage(stillFree ? saved.stage : "form");
+        setForm((f) => ({ ...f, ...saved.form, ...(known ? { name: known.name || saved.form.name, email: known.email, phone: known.phone || saved.form.phone, birthDate: known.birthDate || saved.form.birthDate } : {}) }));
+        if (saved.time && !stillFree && saved.step === 3) setError(t.errors.taken);
+      }
+    } catch {
+      // kaputter Speicher: einfach frisch beginnen
+    }
+    restored.current = true;
+    const id = window.setTimeout(() => trackStep("open"), 800);
+    return () => window.clearTimeout(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (!restored.current) return;
+    try {
+      if (!service) sessionStorage.removeItem(SAVE_KEY);
+      else {
+        const { website: _hp, ...rest } = form;
+        void _hp;
+        sessionStorage.setItem(SAVE_KEY, JSON.stringify({ at: Date.now(), serviceId: service.id, date, time, step, stage, form: rest } satisfies Saved));
+      }
+    } catch {
+      // privater Modus o. Ä.
+    }
+  }, [service, date, time, step, stage, form]);
 
   /** Freie Zeiten für alle Leistungen auf einmal laden. Wechselt man die Leistung, ist alles schon da. */
   const loadingRef = useRef<Promise<ByDuration | null> | null>(null);
@@ -142,7 +223,6 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
   }
 
   // Leistung gewählt: Zeiten sofort aus dem Vorrat zeigen, sonst laden; alte Daten still auffrischen
-  const firstService = useRef(true);
   useEffect(() => {
     if (!service) return;
     const have = byDuration?.[service.durationMin];
@@ -239,7 +319,13 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
   function chooseService(s: Service) {
     setService(s);
     setStep(2);
+    trackStep("service");
   }
+
+  // Fehlermeldungen, die Kunden sehen, im Admin sammeln (ohne persönliche Angaben)
+  useEffect(() => {
+    if (error) trackStep("error", error);
+  }, [error]);
 
   function pickDay(k: string) {
     setDate(k);
@@ -273,6 +359,7 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
         return;
       }
       setStage("code");
+      trackStep("code");
       setCode("");
       setResendAt(Date.now() + (data.resendIn ?? 30) * 1000);
       setNow(Date.now());
@@ -311,6 +398,11 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
       }
       // Offene Push-Abfrage nicht durch den Seitenwechsel abbrechen (höchstens 15 Sekunden warten)
       if (pushAsk.current) await Promise.race([pushAsk.current, new Promise((r) => setTimeout(r, 15000))]);
+      trackStep("booked");
+      try {
+        sessionStorage.removeItem(SAVE_KEY);
+      } catch {}
+      restored.current = false;
       router.push(`${okHref}?id=${data.id}`);
     } catch {
       setError(t.errors.network);
@@ -323,6 +415,7 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
     e.preventDefault();
     // Direkt im Klick nach Push-Erlaubnis fragen (Erinnerung aufs Handy); die Buchung läuft parallel weiter
     if (!pushAsk.current) pushAsk.current = askPushPermission();
+    trackStep("submit");
     requestCode();
   }
 
@@ -475,7 +568,7 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
               )}
               <div className="step-actions">
                 <button type="button" className="btn btn-light" onClick={() => setStep(1)}>{common.back}</button>
-                <button type="button" className="btn btn-dark" disabled={!date || !time} onClick={() => setStep(3)}>{common.next}</button>
+                <button type="button" className="btn btn-dark" disabled={!date || !time} onClick={() => { setStep(3); trackStep("time"); }}>{common.next}</button>
               </div>
             </div>
           )}
@@ -496,12 +589,17 @@ export function BookingFlow({ locale, t, common, services, serviceGroups, popula
                 </div>
                 <div className="field">
                   <label htmlFor="birthDate">{t.birthDate}</label>
-                  <input id="birthDate" type="date" className="input" required autoComplete="bday" min="1900-01-01" max={todayZurich()} readOnly={!!known?.birthDate} value={form.birthDate} onChange={(e) => setForm({ ...form, birthDate: e.target.value })} />
+                  <BirthDateInput id="birthDate" required readOnly={!!known?.birthDate} placeholder={t.birthPlaceholder} invalidMessage={t.errors.birthDate} value={form.birthDate} onChange={(v) => setForm((f) => ({ ...f, birthDate: v }))} />
                   {known && !known.birthDate && <small className="field-hint">{t.birthOnce}</small>}
                 </div>
                 <div className="field">
                   <label htmlFor="email">{t.email}</label>
-                  <input id="email" type="email" className="input" required autoComplete="email" inputMode="email" readOnly={!!known} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} />
+                  <input id="email" type="email" className="input" required autoComplete="email" inputMode="email" autoCapitalize="none" spellCheck={false} readOnly={!!known} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value.trim() })} />
+                  {!known && mailSuggestion(form.email) && (
+                    <button type="button" className="field-hint mail-fix" onClick={() => setForm((f) => ({ ...f, email: mailSuggestion(f.email) ?? f.email }))}>
+                      {fill(t.emailTypo, { email: mailSuggestion(form.email) ?? "" })}
+                    </button>
+                  )}
                 </div>
                 <div className="field">
                   <label htmlFor="phone">{t.phone}</label>

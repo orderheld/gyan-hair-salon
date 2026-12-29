@@ -995,6 +995,7 @@ html.app .app-back:active { background: var(--cream); }
 .details .input[readonly] { background: var(--cream); color: var(--taupe); cursor: default; }
 .details .input[readonly]:focus { box-shadow: none; border-color: var(--line); }
 .field-hint { font-size: 12.5px; color: var(--taupe); }
+.mail-fix { display: block; margin-top: 6px; padding: 0; border: 0; background: none; font: inherit; font-size: 13px; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; }
 .account-details { display: grid; gap: 16px; padding: 22px; border-radius: 20px; background: var(--white); border: 1px solid var(--line); }
 .account-details .muted { margin: 0; }
 .account-details .btn { justify-self: start; }
