@@ -42,6 +42,19 @@ export async function POST(request: NextRequest) {
   if (!isLocale(locale) || path.length > 200 || !/^[\w\-/.%]+$/.test(path)) return ok();
   const day = toDateKey(new Date());
 
+  // Buchungsschritte (Trichter): welcher Schritt erreicht wurde, pro Besuch
+  if (body.k === "f") {
+    const step = String(body.m ?? "");
+    const session = String(body.s ?? "");
+    if (!/^[a-z0-9]{8,32}$/.test(session) || !/^(open|service|time|submit|code|booked|error)$/.test(step)) return ok();
+    after(() =>
+      recordEvent({ day, kind: "step", path, message: step === "error" ? `error:${String(body.d ?? "").slice(0, 200)}` : step, detail: session, refHost: "", device: deviceOf(ua) }).catch((e) =>
+        console.error("[GYAN] Schritt speichern:", e),
+      ),
+    );
+    return ok();
+  }
+
   // Ladezeiten, Fehler und fehlende Seiten
   if (body.k === "v" || body.k === "e" || body.k === "404") {
     const kind = body.k;

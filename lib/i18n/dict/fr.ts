@@ -511,6 +511,8 @@ const fr: Dict = {
     email: "E-mail",
     phone: "Téléphone",
     birthDate: "Date de naissance",
+    birthPlaceholder: "JJ.MM.AAAA",
+    emailTypo: "Tu voulais dire {email} ?",
     note: "Souhait ou remarque (facultatif)",
     privacyNote: "Après la réservation, tu reçois une confirmation par e-mail.",
     submit: "Confirmer la réservation",

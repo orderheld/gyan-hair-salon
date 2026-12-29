@@ -107,3 +107,13 @@ export function NotFoundBeacon() {
   }, []);
   return null;
 }
+
+/** Buchungsschritt melden (Trichter im Admin): je Besuch und Schritt zählt nur der erste */
+export function trackStep(step: "open" | "service" | "time" | "submit" | "code" | "booked" | "error", detail = "") {
+  try {
+    const s = sessionStorage.getItem(KEY);
+    if (s) send({ k: "f", p: location.pathname, s, m: step, d: detail.slice(0, 200) });
+  } catch {
+    // Statistik ist nie wichtiger als die Buchung
+  }
+}

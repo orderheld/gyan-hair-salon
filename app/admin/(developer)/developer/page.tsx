@@ -87,6 +87,7 @@ export default async function Developer({ searchParams }: { searchParams: Search
         <a href="#quellen">{t.navSources}</a>
         <a href="#google">{t.navGoogle}</a>
         <a href="#seo">{t.navSeo}</a>
+        <a href="#trichter">{t.funnel}</a>
         <a href="#technik">{t.navTech}</a>
         <a href={`/admin/developer/daten?tage=${days}`} title={t.exportHint}>{t.export} ↗</a>
       </nav>
@@ -415,6 +416,46 @@ export default async function Developer({ searchParams }: { searchParams: Search
                 <VitalsTable rows={tech.pages} first={t.pages} label={(k) => k} t={t} mono />
               </>
             )}
+          </>
+        )}
+      </section>
+
+      <section className="panel" id="trichter">
+        <h2 className="h4">{t.funnel}</h2>
+        <p className="small muted">{t.funnelHint}</p>
+        {!tech.funnel.steps.open ? (
+          <p className="muted">{t.funnelEmpty}</p>
+        ) : (
+          <ul className="dev-funnel">
+            {(["open", "service", "time", "submit", "code", "booked"] as const).map((k, i, list) => {
+              const v = tech.funnel.steps[k] ?? 0;
+              const prev = i ? tech.funnel.steps[list[i - 1]] ?? 0 : 0;
+              return (
+                <li key={k}>
+                  <span>{t.funnelSteps[k]}</span>
+                  <span className="dev-meter" aria-hidden><i className="good" style={{ width: `${Math.round((v / tech.funnel.steps.open) * 100)}%` }} /></span>
+                  <strong>{num.format(v)}</strong>
+                  <small className="muted">
+                    {pct.format(v / tech.funnel.steps.open)}
+                    {i > 0 && prev ? ` · ${pct.format(v / prev)} ${t.funnelOfPrev}` : ""}
+                    {` · ${t.funnelMobile} ${num.format(tech.funnel.mobile[k] ?? 0)}`}
+                  </small>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+        {tech.funnel.errors.length > 0 && (
+          <>
+            <h3 className="h5 dev-sub">{t.funnelErrors}</h3>
+            <ul className="dev-issues">
+              {tech.funnel.errors.map((e) => (
+                <li key={e.message}>
+                  <strong>{fill(t.times, { n: e.count })}</strong>
+                  <span>{e.message}<small className="muted dev-path">{timeFmt.format(e.last)}</small></span>
+                </li>
+              ))}
+            </ul>
           </>
         )}
       </section>

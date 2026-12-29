@@ -1058,3 +1058,14 @@ form[data-dirty] .svc-unsaved { display: inline; }
 }
 .dev-history { display: grid; gap: 20px; scroll-margin-top: 120px; }
 .dev-history .h3 { margin: 0; }
+
+/* Buchungstrichter */
+.dev-funnel { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px; }
+.dev-funnel li { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 48px; grid-template-areas: "lbl bar num" "lbl hint hint"; align-items: center; column-gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.dev-funnel li > span:first-child { grid-area: lbl; }
+.dev-funnel .dev-meter { grid-area: bar; }
+.dev-funnel strong { grid-area: num; text-align: right; font-variant-numeric: tabular-nums; }
+.dev-funnel small { grid-area: hint; }
+@media (max-width: 560px) {
+  .dev-funnel li { grid-template-columns: minmax(0, 1fr) 48px; grid-template-areas: "lbl num" "bar bar" "hint hint"; row-gap: 4px; }
+}

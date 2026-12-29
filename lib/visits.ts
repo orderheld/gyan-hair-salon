@@ -231,11 +231,19 @@ export async function recordVitals(v: { day: string; path: string; device: strin
   if (Math.random() < 0.01) await sql`DELETE FROM vitals WHERE day < ${addDays(toDateKey(new Date()), -KEEP_DAYS)}`;
 }
 
-export async function recordEvent(e: { day: string; kind: "error" | "404"; path: string; message: string; detail: string; refHost: string; device: string }) {
+export async function recordEvent(e: { day: string; kind: "error" | "404" | "step"; path: string; message: string; detail: string; refHost: string; device: string }) {
   const sql = await getSql();
-  // Schutz gegen Fluten: höchstens 300 Meldungen pro Tag
-  const [c] = await sql`SELECT count(*) AS n FROM site_events WHERE day = ${e.day}`;
-  if (n(c?.n) >= 300) return;
+  // Schutz gegen Fluten: höchstens 300 Fehlermeldungen bzw. 2000 Buchungsschritte pro Tag
+  const step = e.kind === "step";
+  const [c] = step
+    ? await sql`SELECT count(*) AS n FROM site_events WHERE day = ${e.day} AND kind = 'step'`
+    : await sql`SELECT count(*) AS n FROM site_events WHERE day = ${e.day} AND kind <> 'step'`;
+  if (n(c?.n) >= (step ? 2000 : 300)) return;
+  // Jeder Schritt zählt pro Besuch nur einmal (Fehler dürfen sich wiederholen)
+  if (step && !e.message.startsWith("error:")) {
+    const [dup] = await sql`SELECT 1 FROM site_events WHERE day = ${e.day} AND kind = 'step' AND message = ${e.message} AND detail = ${e.detail} LIMIT 1`;
+    if (dup) return;
+  }
   await sql`INSERT INTO site_events (day, kind, path, message, detail, ref_host, device)
             VALUES (${e.day}, ${e.kind}, ${clip(e.path, 200)}, ${clip(e.message, 300)}, ${clip(e.detail, 300)}, ${clip(e.refHost, 100)}, ${e.device})`;
   if (Math.random() < 0.05) await sql`DELETE FROM site_events WHERE day < ${addDays(toDateKey(new Date()), -120)}`;
@@ -253,6 +261,8 @@ export type TechStats = {
   daily: { day: string; lcp: number | null; samples: number }[];
   errors: { message: string; path: string; detail: string; count: number; last: Date }[];
   notFound: { path: string; refHost: string; count: number; last: Date }[];
+  /** Buchungstrichter: Besuche pro erreichtem Schritt, dazu die Fehlermeldungen, die Kunden gesehen haben */
+  funnel: { steps: Record<string, number>; mobile: Record<string, number>; errors: { message: string; count: number; last: Date }[] };
 };
 
 const vital = (r: Row, key: string): VitalRow => ({
@@ -273,7 +283,7 @@ export async function getTechStats(days: number): Promise<TechStats> {
     percentile_cont(0.75) WITHIN GROUP (ORDER BY lcp) AS lcp, percentile_cont(0.75) WITHIN GROUP (ORDER BY inp) AS inp,
     percentile_cont(0.75) WITHIN GROUP (ORDER BY cls) AS cls, percentile_cont(0.75) WITHIN GROUP (ORDER BY fcp) AS fcp,
     percentile_cont(0.75) WITHIN GROUP (ORDER BY ttfb) AS ttfb`;
-  const [all, byDevice, pages, daily, errors, notFound] = await Promise.all([
+  const [all, byDevice, pages, daily, errors, notFound, steps, stepErrors] = await Promise.all([
     sql.query(`SELECT ${p75} FROM vitals WHERE day BETWEEN $1 AND $2`, [from, to]),
     sql.query(`SELECT device, ${p75} FROM vitals WHERE day BETWEEN $1 AND $2 GROUP BY device ORDER BY 2 DESC`, [from, to]),
     sql.query(`SELECT path, ${p75} FROM vitals WHERE day BETWEEN $1 AND $2 GROUP BY path HAVING count(*) >= 3 ORDER BY lcp DESC NULLS LAST LIMIT 12`, [from, to]),
@@ -282,6 +292,10 @@ export async function getTechStats(days: number): Promise<TechStats> {
         WHERE kind = 'error' AND day BETWEEN ${from} AND ${to} GROUP BY message ORDER BY 4 DESC LIMIT 15`,
     sql`SELECT path, max(ref_host) AS ref_host, count(*) AS c, max(at) AS last FROM site_events
         WHERE kind = '404' AND day BETWEEN ${from} AND ${to} GROUP BY path ORDER BY 3 DESC LIMIT 15`,
+    sql`SELECT message, count(DISTINCT detail) AS c, count(DISTINCT detail) FILTER (WHERE device = 'mobile') AS m FROM site_events
+        WHERE kind = 'step' AND message NOT LIKE 'error:%' AND day BETWEEN ${from} AND ${to} GROUP BY message`,
+    sql`SELECT substr(message, 7) AS message, count(*) AS c, max(at) AS last FROM site_events
+        WHERE kind = 'step' AND message LIKE 'error:%' AND day BETWEEN ${from} AND ${to} GROUP BY 1 ORDER BY 2 DESC LIMIT 10`,
   ]);
   const overall = n(all[0]?.samples) ? [vital(all[0], "all"), ...byDevice.map((r) => vital(r, String(r.device)))] : [];
   return {
@@ -290,6 +304,11 @@ export async function getTechStats(days: number): Promise<TechStats> {
     daily: daily.map((r) => ({ day: String(r.day), lcp: r.lcp === null ? null : n(r.lcp), samples: n(r.samples) })),
     errors: errors.map((r) => ({ message: String(r.message), path: String(r.path), detail: String(r.detail ?? ""), count: n(r.c), last: new Date(r.last) })),
     notFound: notFound.map((r) => ({ path: String(r.path), refHost: String(r.ref_host ?? ""), count: n(r.c), last: new Date(r.last) })),
+    funnel: {
+      steps: Object.fromEntries(steps.map((r) => [String(r.message), n(r.c)])),
+      mobile: Object.fromEntries(steps.map((r) => [String(r.message), n(r.m)])),
+      errors: stepErrors.map((r) => ({ message: String(r.message), count: n(r.c), last: new Date(r.last) })),
+    },
   };
 }
 

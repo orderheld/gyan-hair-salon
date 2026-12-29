@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { BirthDateInput } from "./BirthDateInput";
 import { useState } from "react";
 import { toast } from "@/components/ui/Toast";
 
@@ -12,7 +13,6 @@ export function AccountDetails({ locale, t, email, initial }: { locale: string; 
   const [form, setForm] = useState(initial);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
-  const today = new Date().toISOString().slice(0, 10);
 
   async function save(e: React.FormEvent) {
     e.preventDefault();
@@ -52,7 +52,14 @@ export function AccountDetails({ locale, t, email, initial }: { locale: string; 
         </div>
         <div className="field">
           <label htmlFor="acc-birth">{t.birthDate}</label>
-          <input id="acc-birth" className="input" type="date" required min="1900-01-01" max={today} autoComplete="bday" value={form.birthDate} onChange={(e) => setForm({ ...form, birthDate: e.target.value })} />
+          <BirthDateInput
+            id="acc-birth"
+            required
+            placeholder={locale === "fr" ? "JJ.MM.AAAA" : locale === "en" ? "DD.MM.YYYY" : "TT.MM.JJJJ"}
+            invalidMessage={locale === "fr" ? "Date invalide (JJ.MM.AAAA)" : locale === "en" ? "Invalid date (DD.MM.YYYY)" : "Ungültiges Datum (TT.MM.JJJJ)"}
+            value={form.birthDate}
+            onChange={(v) => setForm((f) => ({ ...f, birthDate: v }))}
+          />
         </div>
       </div>
       {msg && <div className={`alert ${msg.ok ? "alert-ok" : "alert-error"}`} role="status">{msg.text}</div>}
