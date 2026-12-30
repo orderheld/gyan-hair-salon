@@ -41,7 +41,7 @@ Kommen Trauzeugen oder Familie mit, die auch frisch geschnitten sein wollen? Dan
 
 Fürs Vorstellungsgespräch gilt: gepflegt, aber nicht frisch vom Stuhl. Ideal ist ein Schnitt drei bis sieben Tage vorher, je nach Länge. Wichtiger als ein Trend ist ein Look, der zu dir und zur Branche passt. Saubere Konturen am Nacken und um die Ohren machen den grössten Unterschied, denn genau darauf fällt der Blick im Gespräch.
 
-Hast du nur wenig Vorlauf? Kein Problem. Komm während der Öffnungszeiten ohne Termin vorbei oder schau in der [Online-Buchung](page:booking), welche Zeiten frei sind.
+Hast du nur wenig Vorlauf? Kein Problem. Komm während der Öffnungszeiten [ohne Termin](seo:ohne-termin) vorbei oder schau in der [Online-Buchung](page:booking), welche Zeiten frei sind.
 
 ## Rasur: lieber am Vortag
 
@@ -83,7 +83,7 @@ Des témoins ou des proches veulent aussi être fraîchement coiffés ? Appelle-
 
 Pour un entretien, la règle est simple : soigné, mais pas tout juste sorti du fauteuil. L'idéal est une coupe trois à sept jours avant, selon la longueur. Plus qu'une tendance, compte un look qui te correspond et qui convient au secteur. Des contours nets à la nuque et autour des oreilles font la plus grande différence, car c'est là que le regard se pose pendant l'entretien.
 
-Peu de temps devant toi ? Pas de problème. Passe sans rendez-vous pendant les heures d'ouverture ou regarde dans la [réservation en ligne](page:booking) quels créneaux sont libres.
+Peu de temps devant toi ? Pas de problème. Passe [sans rendez-vous](seo:ohne-termin) pendant les heures d'ouverture ou regarde dans la [réservation en ligne](page:booking) quels créneaux sont libres.
 
 ## Le rasage : plutôt la veille
 
@@ -125,7 +125,7 @@ Are groomsmen or family coming along who also want a fresh cut? Call us early on
 
 For an interview the rule is: well groomed, but not straight out of the chair. Ideally get your cut three to seven days before, depending on length. A look that suits you and the industry matters more than a trend. Clean lines at the neck and around the ears make the biggest difference, because that is exactly where people look during a conversation.
 
-Short on time? No problem. Walk in during opening hours or check our [online booking](page:booking) for free slots.
+Short on time? No problem. [Walk in](seo:ohne-termin) during opening hours or check our [online booking](page:booking) for free slots.
 
 ## Shave: better the day before
 
