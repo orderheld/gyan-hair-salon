@@ -58,7 +58,7 @@ Bezahlt wird bar, mit Karte oder mit TWINT. Wenn du online buchst, siehst du dei
 
 GYAN ist [Barbier und Barbershop in Biel](seo:barbier) und gleichzeitig ein [Coiffeur in Biel](seo:coiffeur), ganz auf Männer ausgerichtet. Wo der Unterschied liegt, erklärt der Artikel [Barber oder Coiffeur?](blog:barber-oder-coiffeur-biel).
 
-Der Salon liegt an der Zentralstrasse 22, wenige Gehminuten vom Bahnhof Biel. Geöffnet ist Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr und Samstag 8.30 bis 18 Uhr. [Buche deinen ersten Termin online](page:booking), wir freuen uns auf dich.`,
+Der Salon, dein [Herrencoiffeur in Biel](seo:herrencoiffeur), liegt an der Zentralstrasse 22, wenige Gehminuten vom Bahnhof Biel. Geöffnet ist Montag bis Mittwoch 9 bis 19 Uhr, Donnerstag und Freitag 9 bis 20 Uhr und Samstag 8.30 bis 18 Uhr. [Buche deinen ersten Termin online](page:booking), wir freuen uns auf dich.`,
     fr: `Nouveau coiffeur, nouveau barbershop, nouvelle ville : la première visite paraît souvent un peu inhabituelle. Comment réserver ? Que dire ? Combien de temps ça dure ? Pour que tu t'installes détendu dans le fauteuil, voici étape par étape comment se passe une visite chez GYAN à la Zentralstrasse 22 à Bienne.
 
 ## 1. Rendez-vous ou sans rendez-vous ?
@@ -96,7 +96,7 @@ Paiement en espèces, par carte ou TWINT. Si tu réserves en ligne, tu retrouves
 
 GYAN est [barbier et barbershop à Bienne](seo:barbier) et en même temps un [coiffeur à Bienne](seo:coiffeur), entièrement consacré aux hommes. La différence est expliquée dans l'article [Barbier ou coiffeur ?](blog:barber-oder-coiffeur-biel).
 
-Le salon se trouve à la Zentralstrasse 22, à quelques minutes à pied de la gare de Bienne. Ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. [Réserve ton premier rendez-vous en ligne](page:booking), on se réjouit de te recevoir.`,
+Le salon, ton [coiffeur homme à Bienne](seo:herrencoiffeur), se trouve à la Zentralstrasse 22, à quelques minutes à pied de la gare de Bienne. Ouvert du lundi au mercredi de 9 h à 19 h, jeudi et vendredi de 9 h à 20 h et samedi de 8 h 30 à 18 h. [Réserve ton premier rendez-vous en ligne](page:booking), on se réjouit de te recevoir.`,
     en: `New hairdresser, new barbershop, new city: a first visit often feels a little unfamiliar. How do I book? What do I say? How long does it take? So you can sit down in the chair relaxed, here is a step-by-step look at how a visit to GYAN on Zentralstrasse 22 in Biel works.
 
 ## 1. Appointment or walk-in?
@@ -134,6 +134,6 @@ You can pay in cash, by card or with TWINT. If you book online, you will find yo
 
 GYAN is a [barber and barbershop in Biel](seo:barbier) and at the same time a [hairdresser in Biel](seo:coiffeur), focused entirely on men. The difference is explained in the article [Barber or hairdresser?](blog:barber-oder-coiffeur-biel).
 
-The salon is at Zentralstrasse 22, a few minutes' walk from Biel station. We are open Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm, and Saturday 8:30 am to 6 pm. [Book your first appointment online](page:booking), we look forward to seeing you.`,
+The salon, your [men's hairdresser in Biel](seo:herrencoiffeur), is at Zentralstrasse 22, a few minutes' walk from Biel station. We are open Monday to Wednesday 9 am to 7 pm, Thursday and Friday 9 am to 8 pm, and Saturday 8:30 am to 6 pm. [Book your first appointment online](page:booking), we look forward to seeing you.`,
   },
 };
