@@ -8,22 +8,23 @@ export const post: BlogPost = {
     en: "mens-haircut-trends-biel",
   },
   date: "2026-10-06",
+  updated: "2027-01-01",
   related: { services: ["haarschnitt-biel", "gyan-signature", "haarschnitt-und-bart"], seo: ["coiffeur", "herrencoiffeur", "fade"] },
   image: "/images/cut-mulet.jpg",
   title: {
-    de: "Herrenfrisuren Trends 2026: Was in Biel gerade getragen wird",
-    fr: "Tendances coupes homme 2026 : ce qui se porte à Bienne",
-    en: "Men's Haircut Trends 2026: What Biel Is Wearing Right Now",
+    de: "Herrenfrisuren Trends 2027: Was in Biel gerade getragen wird",
+    fr: "Tendances coupes homme 2027 : ce qui se porte à Bienne",
+    en: "Men's Haircut Trends 2027: What Biel Is Wearing Right Now",
   },
   description: {
-    de: "Modern Mullet, Textured Crop, Taper oder Seitenscheitel: die Herrenfrisuren-Trends 2026 und was in Biel gerade gefragt ist. Plus: der GYAN Standard.",
-    fr: "Mulet moderne, textured crop, taper ou raie de côté : les tendances coupes homme 2026 et ce qui plaît à Bienne. Avec le look GYAN Standard.",
-    en: "Modern mullet, textured crop, taper or classic side part: the men's haircut trends of 2026 and what's popular in Biel, plus The GYAN Standard look.",
+    de: "Modern Mullet, Textured Crop, Taper oder Seitenscheitel: die Herrenfrisuren-Trends 2027 und was in Biel gerade gefragt ist. Plus: der GYAN Standard.",
+    fr: "Mulet moderne, textured crop, taper ou raie de côté : les tendances coupes homme 2027 et ce qui plaît à Bienne. Avec le look GYAN Standard.",
+    en: "Modern mullet, textured crop, taper or classic side part: the men's haircut trends of 2027 and what's popular in Biel, plus The GYAN Standard look.",
   },
   body: {
-    de: `Biel ist eine Stadt, die nie ganz in eine Schublade passt: zweisprachig, kreativ, mit Uhrmacher-Tradition und Seeblick. Genau so vielfältig sind die Frisuren, die wir als [Herrencoiffeur in Biel](seo:herrencoiffeur) an der Zentralstrasse 22 jeden Tag schneiden. Trotzdem zeichnen sich 2026 ein paar klare Richtungen ab. Hier ist unser Überblick, was gerade getragen wird und für wen es passt.
+    de: `Biel ist eine Stadt, die nie ganz in eine Schublade passt: zweisprachig, kreativ, mit Uhrmacher-Tradition und Seeblick. Genau so vielfältig sind die Frisuren, die wir als [Herrencoiffeur in Biel](seo:herrencoiffeur) an der Zentralstrasse 22 jeden Tag schneiden. Trotzdem zeichnen sich 2027 ein paar klare Richtungen ab. Hier ist unser Überblick, was gerade getragen wird und für wen es passt.
 
-## Die Trends 2026 im Überblick
+## Die Trends 2027 im Überblick
 
 **Der Modern Mullet: kontrolliert statt wild.** Der Mullet ist zurück, aber erwachsener. Kurze, sauber ausgearbeitete Seiten, oft mit einem leichten Fade, dazu oben Textur und hinten etwas mehr Länge, die weich in den Nacken fällt. Der Unterschied zum Achtziger-Original: Die Übergänge sind fliessend, nichts wirkt wie ein Kostüm. Der Modern Mullet steht Männern mit dichtem Haar und etwas Mut, und er funktioniert besonders gut mit natürlicher Welle.
 
@@ -31,7 +32,7 @@ export const post: BlogPost = {
 
 **Taper: der leise Klassiker.** Nicht jeder will einen markanten Fade. Der Taper verkürzt das Haar nur an den Koteletten und im Nacken und lässt den Rest natürlich. Das Resultat sieht gepflegt aus, wächst schön heraus und passt ins Büro genauso wie zum Wochenende im Seeland. Wenn du den Unterschied zwischen Taper und Fade genau verstehen willst, lies unseren Beitrag zu [Skin Fade, Low Fade und Taper](blog:skin-fade-low-fade-taper-unterschied).
 
-**Der klassische Seitenscheitel.** Zeitlos und 2026 wieder sehr präsent: der Seitenscheitel mit sauberem Schnitt an den Seiten. Er wirkt elegant, ohne steif zu sein, vor allem wenn das Deckhaar nicht zu glatt gestylt wird. Ideal für Männer, die einen Look suchen, der zu Hemd und Sakko passt und trotzdem modern bleibt.
+**Der klassische Seitenscheitel.** Zeitlos und 2027 wieder sehr präsent: der Seitenscheitel mit sauberem Schnitt an den Seiten. Er wirkt elegant, ohne steif zu sein, vor allem wenn das Deckhaar nicht zu glatt gestylt wird. Ideal für Männer, die einen Look suchen, der zu Hemd und Sakko passt und trotzdem modern bleibt.
 
 ## Der GYAN Standard
 
@@ -51,9 +52,9 @@ Am Ende zählt nicht, was gerade auf Social Media läuft, sondern was an dir gut
 ## Dein nächster Look
 
 Du willst einen dieser Trends ausprobieren oder deinen Schnitt einfach auf das nächste Level bringen? [Buche deinen Termin online](page:booking) und wir finden gemeinsam die Form, die zu dir passt. Wenn du spontan bist: Zana und das Team empfangen dich während der Öffnungszeiten auch [ohne Termin](seo:ohne-termin), wenige Gehminuten vom Bahnhof Biel.`,
-    fr: `Bienne ne rentre jamais tout à fait dans une case : bilingue, créative, horlogère et tournée vers le lac. Les coupes que nous réalisons chaque jour comme [coiffeur homme à Bienne](seo:herrencoiffeur), à la Zentralstrasse 22, sont à son image. Pourtant, quelques grandes tendances se dessinent clairement en 2026. Voici notre tour d'horizon de ce qui se porte, et pour qui.
+    fr: `Bienne ne rentre jamais tout à fait dans une case : bilingue, créative, horlogère et tournée vers le lac. Les coupes que nous réalisons chaque jour comme [coiffeur homme à Bienne](seo:herrencoiffeur), à la Zentralstrasse 22, sont à son image. Pourtant, quelques grandes tendances se dessinent clairement en 2027. Voici notre tour d'horizon de ce qui se porte, et pour qui.
 
-## Les tendances 2026 en bref
+## Les tendances 2027 en bref
 
 **Le mulet moderne : maîtrisé, pas sauvage.** Le mulet fait son retour, mais en version adulte. Des côtés courts et nets, souvent avec un léger dégradé, de la texture sur le dessus et un peu plus de longueur à l'arrière, qui retombe en douceur sur la nuque. La différence avec l'original des années 80 ? Des transitions fluides, rien qui ressemble à un déguisement. Le mulet moderne va bien aux cheveux épais et aux hommes qui osent, surtout avec une ondulation naturelle.
 
@@ -61,7 +62,7 @@ Du willst einen dieser Trends ausprobieren oder deinen Schnitt einfach auf das n
 
 **Le taper : le classique discret.** Tout le monde ne veut pas d'un dégradé marqué. Le taper raccourcit seulement les pattes et la nuque et laisse le reste naturel. Résultat : un look soigné, qui repousse joliment et qui convient aussi bien au bureau qu'au week-end dans le Seeland. Pour bien comprendre la différence entre taper et fade, lis notre article sur le [skin fade, le low fade et le taper](blog:skin-fade-low-fade-taper-unterschied).
 
-**La raie de côté classique.** Intemporelle et très présente en 2026 : la raie de côté avec des côtés nets. Elle a de l'allure sans paraître rigide, surtout si le dessus n'est pas coiffé trop lisse. Idéale pour l'homme qui veut un look compatible avec chemise et veston, tout en restant actuel.
+**La raie de côté classique.** Intemporelle et très présente en 2027 : la raie de côté avec des côtés nets. Elle a de l'allure sans paraître rigide, surtout si le dessus n'est pas coiffé trop lisse. Idéale pour l'homme qui veut un look compatible avec chemise et veston, tout en restant actuel.
 
 ## Le GYAN Standard
 
@@ -81,9 +82,9 @@ Au final, ce qui compte n'est pas ce qui tourne sur les réseaux, mais ce qui te
 ## Ton prochain look
 
 Envie de tester l'une de ces tendances ou simplement de faire passer ta coupe au niveau supérieur ? [Réserve ton rendez-vous en ligne](page:booking) et nous trouverons ensemble la forme qui te correspond. Si tu préfères la spontanéité, Zana et l'équipe t'accueillent [sans rendez-vous](seo:ohne-termin) pendant les heures d'ouverture, à quelques minutes à pied de la gare de Bienne.`,
-    en: `Biel never quite fits into one box: bilingual, creative, rooted in watchmaking and facing the lake. The haircuts we do every day as a [men's hairdresser in Biel](seo:herrencoiffeur) on Zentralstrasse 22 are just as varied. Still, a few clear directions are shaping 2026. Here is our take on what men are wearing right now, and who each look suits.
+    en: `Biel never quite fits into one box: bilingual, creative, rooted in watchmaking and facing the lake. The haircuts we do every day as a [men's hairdresser in Biel](seo:herrencoiffeur) on Zentralstrasse 22 are just as varied. Still, a few clear directions are shaping 2027. Here is our take on what men are wearing right now, and who each look suits.
 
-## The 2026 trends at a glance
+## The 2027 trends at a glance
 
 **The modern mullet: controlled, not wild.** The mullet is back, but it has grown up. Short, cleanly worked sides, often with a subtle fade, texture on top and a little extra length at the back that falls softly onto the neck. The difference from the eighties original is in the blending: everything flows, nothing looks like a costume. The modern mullet suits men with thick hair and a bit of confidence, and it works especially well with a natural wave.
 
@@ -91,7 +92,7 @@ Envie de tester l'une de ces tendances ou simplement de faire passer ta coupe au
 
 **The taper: the quiet classic.** Not everyone wants a bold fade. A taper only shortens the hair at the sideburns and the nape and leaves the rest natural. The result looks groomed, grows out nicely and works in the office as well as on a weekend in the Seeland. If you want to understand exactly how a taper differs from a fade, read our guide to [skin fade, low fade and taper](blog:skin-fade-low-fade-taper-unterschied).
 
-**The classic side part.** Timeless and very present in 2026: the side part with clean, tidy sides. It looks sharp without being stiff, especially when the top is not styled too flat. A great choice if you want a cut that goes with a shirt and blazer and still feels current.
+**The classic side part.** Timeless and very present in 2027: the side part with clean, tidy sides. It looks sharp without being stiff, especially when the top is not styled too flat. A great choice if you want a cut that goes with a shirt and blazer and still feels current.
 
 ## The GYAN Standard
 
