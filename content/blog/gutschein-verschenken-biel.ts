@@ -49,7 +49,7 @@ Ein Coiffeur-Gutschein passt zu mehr Gelegenheiten, als man denkt:
 Am einfachsten orientierst du dich an einer konkreten Leistung. So weiss die beschenkte Person sofort, was sie damit machen kann:
 
 - **Ein Haarschnitt für einen Freund:** Der [Herren Haarschnitt](service:haarschnitt-biel) kostet bei Online-Buchung aktuell CHF 40. Ein Gutschein in dieser Höhe deckt einen kompletten Schnitt.
-- **Haarschnitt und Bart:** Mit dem [GYAN Classic Paket](service:haarschnitt-und-bart) gibt es Schnitt und Bartpflege in einem Termin.
+- **Haarschnitt und Bart:** Mit dem [GYAN Classic Paket](service:haarschnitt-und-bart) gibt es Schnitt und [Bartpflege](seo:bart) in einem Termin.
 - **Etwas Besonderes:** Beim [GYAN Signature Cut](service:gyan-signature) stylen wir die Haare und zeigen, wie man sie zu Hause selbst in Form bringt.
 - **Das Rundum-Erlebnis:** Wer sich richtig verwöhnen lassen soll, freut sich über den [GYAN Full Service](service:gyan-full-service).
 
@@ -92,7 +92,7 @@ Un bon chez le coiffeur convient à bien plus d'occasions qu'on ne le pense :
 Le plus simple, c'est de partir d'une prestation précise. Ainsi, la personne qui reçoit le bon sait tout de suite ce qu'elle peut en faire :
 
 - **Une coupe offerte à un ami :** la [coupe homme](service:haarschnitt-biel) coûte actuellement CHF 40 avec la réservation en ligne. Un bon de ce montant couvre une coupe complète.
-- **Coupe et barbe :** avec la [formule GYAN Classic](service:haarschnitt-und-bart), coupe et soin de la barbe se font en un seul rendez-vous.
+- **Coupe et barbe :** avec la [formule GYAN Classic](service:haarschnitt-und-bart), coupe et [soin de la barbe](seo:bart) se font en un seul rendez-vous.
 - **Un peu plus d'exception :** avec le [GYAN Signature Cut](service:gyan-signature), on coiffe les cheveux et on montre comment les mettre en forme soi-même à la maison.
 - **L'expérience complète :** pour se faire vraiment chouchouter, rien ne vaut le [GYAN Full Service](service:gyan-full-service).
 
@@ -135,7 +135,7 @@ A barber voucher works for more occasions than you might think:
 The easiest way is to base the amount on a specific service. That way, whoever receives it knows straight away what they can book:
 
 - **A haircut for a friend:** our [men's haircut](service:haarschnitt-biel) currently costs CHF 40 when booked online. A voucher for that amount covers a complete cut.
-- **Haircut and beard:** the [GYAN Classic package](service:haarschnitt-und-bart) takes care of the cut and the beard in one appointment.
+- **Haircut and beard:** the [GYAN Classic package](service:haarschnitt-und-bart) takes care of the cut and the [beard](seo:bart) in one appointment.
 - **Something special:** with the [GYAN Signature Cut](service:gyan-signature) we style the hair and show how to style it at home.
 - **The full experience:** for someone who deserves proper pampering, go for the [GYAN Full Service](service:gyan-full-service).
 
